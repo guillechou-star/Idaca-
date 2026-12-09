@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "items": [
+  {
+   "country": "MX",
+   "date": "2026-12-09",
+   "title": [
+    "雪恩鮑姆：G20 與川普會面取決於美墨過渡關稅協議",
+    "Sheinbaum: la reunión con Trump en el G20 depende de un acuerdo arancelario",
+    "Sheinbaum: G20 meeting with Trump hinges on interim tariff deal"
+   ],
+   "summary": [
+    "墨西哥總統表示雙方已很接近但仍有分歧；墨西哥汽車業協會要求美方把墨製汽車關稅從 25% 降至 15%。此協議與 USMCA 檢討分開進行，尚未確認達成。",
+    "La presidenta dijo que ambas partes están cerca pero aún con diferencias; la industria automotriz pide bajar el arancel a los autos mexicanos de 25% a 15%. El acuerdo es aparte de la revisión del T-MEC y no está confirmado.",
+    "The president said both sides are close but still disagree; Mexico's auto industry wants the US tariff on Mexican-built cars cut from 25% to 15%. The deal is separate from the USMCA review and not yet confirmed."
+   ],
+   "source": "Reuters / Investing.com",
+   "url": "https://www.investing.com/news/economy-news/usmexico-meeting-at-g20-hinges-on-trade-deal-sheinbaum-says-5076925"
+  },
   {
    "country": "MX",
    "date": "2026-12-04",
@@ -16,38 +32,6 @@
    ],
    "source": "The Rio Times",
    "url": "https://www.riotimesonline.com/sheinbaum-usmca-review-continues-bilateral-tariff-deal-separate-2026/"
-  },
-  {
-   "country": "MX",
-   "date": "2026-12-03",
-   "title": [
-    "美墨過渡貿易協議接近達成，雪恩鮑姆表示樂觀",
-    "Sheinbaum, optimista ante un acuerdo comercial interino con EE. UU.",
-    "Sheinbaum optimistic as Mexico and the US near an interim trade deal"
-   ],
-   "summary": [
-    "墨方要求調降汽車、鋁、鋼的關稅；美方則希望墨西哥增加投資並擴大進口美國商品。協議文本尚未公布。",
-    "México pide aranceles más bajos para autos, aluminio y acero; EE. UU. busca más inversión e importaciones. Aún no hay texto publicado.",
-    "Mexico wants lower tariffs on cars, aluminium and steel; the US wants more investment and imports. No text has been published yet."
-   ],
-   "source": "Mexico News Daily",
-   "url": "https://mexiconewsdaily.com/politics/sheinbaum-us-interim-trade-deal-december-3-mananera/"
-  },
-  {
-   "country": "MX",
-   "date": "2026-12-03",
-   "title": [
-    "12 月 14–15 日邁阿密 G20 峰會，可能宣布美墨關稅減免",
-    "La cumbre del G20 en Miami (14–15 dic.) podría anunciar alivio arancelario",
-    "G20 summit in Miami, Dec 14–15, could see tariff relief announced"
-   ],
-   "summary": [
-    "市場關注美方是否在峰會期間宣布調降對墨西哥汽車與金屬的關稅。",
-    "Se espera saber si EE. UU. anunciará en la cumbre una rebaja de aranceles a autos y metales mexicanos.",
-    "Attention is on whether the US will announce lower tariffs on Mexican cars and metals at the summit."
-   ],
-   "source": "U.S. News & World Report",
-   "url": "https://www.usnews.com/news/world/articles/2026-12-03/mexicos-sheinbaum-optimistic-on-us-tariff-relief-on-autos-metals-ahead-of-g20"
   },
   {
    "country": "MX",
@@ -112,6 +96,22 @@
    ],
    "source": "Ámbito",
    "url": "https://www.ambito.com/energia/javier-milei-destaco-32-proyectos-aprobados-us131000-millones-el-rigi-y-anticipo-el-debate-del-super-rigi-n6351957"
+  },
+  {
+   "country": "AR",
+   "date": "2026-12-03",
+   "title": [
+    "阿根廷修改農產品出口登記制度，簡化外貿手續",
+    "Argentina modifica el régimen de exportaciones agrícolas para agilizar el comercio exterior",
+    "Argentina revamps farm-export registration to speed up trade"
+   ],
+   "summary": [
+    "12 月 3 日公布的第 2101/2026 號決議更新農產品出口銷售登記規定，目的在減輕外貿業者的行政負擔。",
+    "La Resolución 2101/2026, publicada el 3 de diciembre, actualiza el registro de ventas al exterior de productos agrícolas para reducir cargas administrativas.",
+    "Resolution 2101/2026, published on December 3, updates the registry of farm-product export sales to cut paperwork for traders."
+   ],
+   "source": "Infobae",
+   "url": "https://www.infobae.com/movant/2026/12/03/argentina-modifica-el-regimen-de-exportaciones-agricolas-para-agilizar-el-comercio-exterior/"
   },
   {
    "country": "AR",
