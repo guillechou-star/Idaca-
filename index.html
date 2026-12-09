@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>展開國際 IDAC-A</title>
+<meta name="claude:search" content="A dark, gold-accented company website with daily Mexico and Argentina trade headlines for a Taiwan to Latin America trade bridge firm, in Chinese, Spanish and English. It has an animated trade-route hero, a one-minute intro video carousel with music, services, member companies, 2027 Mexico trade shows and contact details. Like a premium B2B corporate site or trade consultancy homepage.">
+<meta name="description" content="展開國際有限公司 IDAC-A：深耕中南美洲 50 年的跨國商貿橋樑，帶台灣企業參展、設廠、開公司，把產品賣進墨西哥與中南美洲。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, a premium company website for B2B owners
+   IDEA a gold trade route across the night Pacific: Taiwan to Latin America
+   PICTURE the route drawn large in the hero, cities lit, a token travelling it
+   COLOUR near-black ground, gold leading, ivory text, one deep green-teal for the second track
+   TYPE Noto Serif TC display + Noto Sans TC text
+   LAYOUT laptop: title band top-left over the full-width route; phone: title, route, buttons */
+:root{color-scheme:dark;--bg:#0c0b09;--bg2:#15130f;--line:#3a3122;--ink:#f3eee4;--mute:#b5ab98;--gold:#d9b25f;--gold2:#f3d58f;--deep:#2f6b62}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--gold2)}
+h1,h2,h3{font-family:"Noto Serif TC",serif;line-height:1.15;letter-spacing:-.01em;margin:0}
+h2{font-size:clamp(28px,3.4vw,42px)}
+h3{font-size:21px}
+p{margin:0}
+.wrap{max-width:1200px;margin:0 auto}
+.band{padding-block:clamp(48px,7vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.alt{background:var(--bg2);border-block:1px solid #221d15}
+.lead{color:var(--mute);font-size:17px;max-width:62ch;margin-top:12px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:rgba(12,11,9,.92);backdrop-filter:blur(8px);border-bottom:1px solid #221d15;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:11}
+.bar{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);margin-right:auto}
+.brand b{font-family:"Noto Serif TC",serif;font-size:22px;color:var(--gold2);letter-spacing:.06em}
+.brand span{font-size:13px;color:var(--mute)}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-size:15px}
+nav a:hover{color:var(--gold2)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--mute);font:500 14px "Noto Sans TC",sans-serif;padding:8px 12px;min-height:40px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--gold);color:#15110a}
+.hero{padding-bottom:0}
+.hero h1{font-size:clamp(38px,6vw,72px);font-weight:900;color:var(--gold2);max-width:14ch}
+.hero .lead{font-size:clamp(17px,1.6vw,20px);color:var(--ink);opacity:.86}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;border:1.5px solid var(--gold)}
+.btn.main{background:var(--gold);color:#15110a}
+.btn.ghost{color:var(--gold2)}
+.btn:hover{filter:brightness(1.08)}
+.fig{position:relative;height:clamp(300px,38vw,460px);margin-top:20px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:0;border-top:1px solid var(--line)}
+.stats div{padding:22px 16px 26px 0}
+.stats b{display:block;font-family:"Noto Serif TC",serif;font-size:clamp(34px,4vw,48px);color:var(--gold2);line-height:1.1;white-space:nowrap}
+.stats span{color:var(--mute);font-size:15px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px}
+.card{border:1px solid var(--line);border-radius:18px;padding:26px;background:rgba(255,255,255,.015)}
+.card h3{color:var(--gold2);margin-bottom:8px}
+.card p{color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:36px}
+.track{border:1px solid var(--line);border-radius:18px;padding:26px}
+.track h3{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.track h3 small{font:500 14px "Noto Sans TC",sans-serif;color:var(--mute)}
+.track ul{margin:16px 0 0;padding-left:20px;display:grid;gap:8px}
+.track.off{border-color:var(--gold)}
+.track.on{border-color:var(--deep)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:28px;counter-reset:s}
+.steps li{list-style:none;border-top:2px solid var(--gold);padding-top:14px}
+.steps li b{display:block;font-size:18px;margin-bottom:4px}
+.steps li b::before{counter-increment:s;content:counter(s) "  ";color:var(--gold2);font-family:"Noto Serif TC",serif}
+.steps li span{color:var(--mute);font-size:15px}
+.steps{padding:0;margin-bottom:0}
+.svc{display:grid;grid-template-columns:repeat(auto-fill,minmax(13.5em,1fr));gap:12px;margin-top:32px}
+.svc div{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:14px;padding:14px}
+.svc i{font:900 20px "Noto Serif TC",serif;font-style:normal;color:#15110a;background:var(--gold);width:40px;height:40px;border-radius:10px;display:grid;place-items:center;flex:none}
+.svc small{display:block;color:var(--mute);font-size:13px}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px;align-items:start}
+.plan{border:1px solid var(--line);border-radius:20px;padding:28px;position:relative}
+.plan.pick{border:2px solid var(--gold);background:rgba(217,178,95,.06)}
+.plan .tag{position:absolute;top:-14px;left:28px;background:var(--gold);color:#15110a;font-size:13px;font-weight:700;padding:3px 12px;border-radius:999px}
+.plan h3{display:flex;align-items:center;gap:12px}
+.plan h3 i{font-style:normal;border:1.5px solid var(--gold);color:var(--gold2);width:40px;height:40px;border-radius:10px;display:grid;place-items:center}
+.plan .who{color:var(--mute);font-size:15px;margin-top:4px}
+.price{font:900 clamp(30px,3vw,38px) "Noto Serif TC",serif;color:var(--gold2);margin-top:18px;white-space:nowrap}
+.price small{font:500 16px "Noto Sans TC",sans-serif;color:var(--mute)}
+.yr{margin-top:8px;padding:10px 14px;border-radius:10px;background:rgba(217,178,95,.1);font-size:15px}
+.yr b{color:var(--ink)}.yr span{color:var(--gold)}
+.plan ul{margin:18px 0 0;padding-left:20px;display:grid;gap:8px;color:#e6dfd1}
+.plan .inc{color:var(--gold);font-size:14px;margin-top:18px}
+.plan .fn{font-size:12px;color:var(--mute)}
+.plan .trial{margin-top:18px;padding:10px 14px;border:1px dashed var(--gold);border-radius:10px;font-size:15px;color:var(--gold2)}
+.guar{margin-top:28px;border:1.5px solid var(--gold);border-radius:18px;padding:22px 26px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;align-items:baseline}
+.guar b{font:900 22px "Noto Serif TC",serif;color:var(--gold2);white-space:nowrap}
+.guar p{color:var(--ink)}
+@media(max-width:720px){.guar{grid-template-columns:minmax(0,1fr)}}
+.note{color:var(--mute);font-size:14px;margin-top:20px}
+.mem{display:grid;grid-template-columns:repeat(auto-fill,minmax(17em,1fr));gap:20px;margin-top:36px}
+.mc{border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:12px;background:rgba(255,255,255,.015)}
+.mc.ph{border-style:dashed}
+.mc .top{display:flex;align-items:center;gap:14px}
+.mc .logo{width:64px;height:64px;border-radius:12px;flex:none;background:#fff;object-fit:contain;padding:6px}
+.mc .box{border:1.5px dashed var(--line);border-radius:12px;display:grid;place-items:center;color:var(--mute);font-size:12px;text-align:center;background:transparent}
+.mc .logo.box{padding:0}
+.mc h3{font-size:19px;color:var(--gold2)}
+.mc .ind{color:var(--mute);font-size:14px}
+.mc .tier{align-self:flex-start;font-size:12px;font-weight:700;padding:2px 10px;border-radius:999px;border:1px solid var(--gold);color:var(--gold2)}
+.mc .tier.a{background:var(--gold);color:#15110a}
+.mc p{color:#e6dfd1;font-size:15px}
+.mc.ph p{color:var(--mute)}
+.mc .pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.mc .pics img,.mc .pics .box{width:100%;aspect-ratio:1;border-radius:10px;object-fit:cover}
+.mc .ask{margin-top:auto;align-self:flex-start;min-height:44px;font-size:15px;padding:0 18px}
+.cats{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.cats button{background:none;border:1px solid var(--line);color:var(--ink);font:500 15px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.cats button b{font-family:"Noto Serif TC",serif;color:var(--gold2);font-size:17px}
+.cats button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#15110a}
+.cats button[aria-pressed=true] b{color:#15110a}
+.cats button small{font-size:12px;opacity:.75}
+.mem{margin-top:24px}
+.mem{align-items:start}
+.mc .vid{width:100%;aspect-ratio:16/9;border-radius:10px;border:0;background:#000;overflow:hidden}
+.mc .vid iframe{width:100%;height:100%;border:0}
+.mc .vid.box{background:transparent}
+.mc audio{width:100%}
+.mc .links{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px}
+.mc .links a,.mc .links span{color:var(--gold2)}
+.mc.ph .links span{color:var(--mute);border:1px dashed var(--line);border-radius:8px;padding:4px 10px}
+.mc.ta .pics{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(min-width:900px){.mc.ta{grid-column:span 2}.mc.ta .pics{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.memcta{margin-top:28px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.memcta p{color:var(--ink);font-size:17px}
+.expo{margin-top:32px;border-top:1px solid var(--line)}
+.expo div{display:grid;grid-template-columns:5.5em minmax(0,1fr) minmax(0,10em) minmax(0,9em);gap:16px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.expo .m{font:900 22px "Noto Serif TC",serif;color:var(--gold2);white-space:nowrap}
+.expo .n{font-weight:700}
+.expo .c,.expo .k{color:var(--mute);font-size:15px}
+.intro{display:block;width:100%;border:0;margin-top:28px;aspect-ratio:16/10.4;background:#000;border-radius:14px}
+.nhead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px 32px;flex-wrap:wrap}
+.nupd{color:var(--mute);font-size:15px;white-space:nowrap}
+.nupd b{color:var(--gold2);font-weight:700}
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(19em,1fr));gap:16px;margin-top:20px}
+.ni{border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:8px;background:rgba(255,255,255,.015)}
+.ni .meta{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mute)}
+.ni .flag{font-weight:700;font-size:12px;padding:2px 10px;border-radius:999px;border:1px solid var(--gold);color:var(--gold2)}
+.ni .flag.ar{border-color:#7fb3d5;color:#a9cfe8}
+.ni h3{font-size:18px;line-height:1.35}
+.ni h3 a{color:var(--ink);text-decoration:none}
+.ni h3 a:hover{color:var(--gold2)}
+.ni p{color:var(--mute);font-size:15px}
+.ni .src{margin-top:auto;font-size:13px;color:var(--gold)}
+.mission{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.route{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.route div{border:1px solid var(--line);border-radius:16px;padding:18px 20px;flex:1 1 9em}
+.route b{display:block;font:900 24px "Noto Serif TC",serif;color:var(--gold2)}
+.route span{color:var(--mute);font-size:14px}
+.route div:last-child b{color:var(--ink)}
+.route em{color:var(--gold);font-style:normal;font-size:22px}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px}
+.rows{display:grid;gap:0;border-top:1px solid var(--line)}
+.rows div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.rows dt,.rows .k{color:var(--mute)}
+.rows a,.rows .v{color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.rows a:hover{color:var(--gold2)}
+footer{border-top:1px solid #221d15;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer b{font-family:"Noto Serif TC",serif;color:var(--gold2);font-size:18px}
+@media(max-width:900px){.grid3,.plans{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.mission,.contact{grid-template-columns:minmax(0,1fr)}.plan.pick{order:-1}}
+@media(max-width:720px){nav{display:none}.two{grid-template-columns:minmax(0,1fr)}.expo div{grid-template-columns:4.5em minmax(0,1fr)}.expo .c,.expo .k{grid-column:2}.expo .c{margin-top:-10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tok{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="brand" href="#top"><b>展開國際</b><span>IDAC-A</span></a>
+    <nav>
+      <a href="#news" data-k="nav9">商貿頭條</a>
+      <a href="#video" data-k="nav8">介紹影片</a>
+      <a href="#about" data-k="nav1">關於我們</a>
+      <a href="#member" data-k="nav2">會員帶團</a>
+      <a href="#services" data-k="nav3">服務項目</a>
+      <a href="#members" data-k="nav7">會員企業</a>
+      <a href="#expos" data-k="nav5">2027 展覽</a>
+      <a href="#contact" data-k="nav6">聯絡我們</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-l="zh" aria-pressed="true">繁中</button>
+      <button type="button" data-l="es" aria-pressed="false">ES</button>
+      <button type="button" data-l="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="band hero">
+  <div class="wrap">
+    <h1 data-k="h1">台灣製造，走進拉丁美洲</h1>
+    <p class="lead" data-k="sub">深耕中南美洲 50 年的跨國商貿橋樑。從參展、設廠到開公司，我們帶台灣企業把產品賣進墨西哥與中南美洲。</p>
+    <div class="cta">
+      <a class="btn main" href="#contact" data-k="cta1">加入會員</a>
+      <a class="btn ghost" href="#contact" data-k="cta2">聯絡我們</a>
+    </div>
+    <div class="fig" id="map" role="img" aria-label="台灣到墨西哥與中南美洲的貿易航線"></div>
+    <div class="stats">
+      <div><b>50</b><span data-k="s1">年中南美洲在地經驗</span></div>
+      <div><b>14</b><span data-k="s2">項一站式服務</span></div>
+      <div><b>3</b><span data-k="s3">地據點：台灣・墨西哥・阿根廷</span></div>
+      <div><b>3</b><span data-k="s4">種語言：中文・西班牙文・英文</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="news">
+  <div class="wrap">
+    <div class="nhead">
+      <div><h2 data-k="nw_t">墨西哥・阿根廷 商貿頭條</h2>
+      <p class="lead" data-k="nw_p">每日整理拉美市場的關稅、貿易協定與經濟動態，幫您掌握出海時機。</p></div>
+      <p class="nupd"><span data-k="nw_u">更新日期</span> <b id="newsDate"></b></p>
+    </div>
+    <div class="cats" id="newsTabs" role="group" aria-label="國家"></div>
+    <div class="news" id="newsList"></div>
+    <p class="note" data-k="nw_n">內容摘要自公開新聞報導，點標題可閱讀原文；預測數字以原報導為準。</p>
+  </div>
+</section>
+<script type="application/json" id="newsSeed">{"updated": "2026-12-09", "items": [{"country": "MX", "date": "2026-12-04", "title": ["雪恩鮑姆：美墨關稅協議不會取代 USMCA", "Sheinbaum: el acuerdo arancelario con EE. UU. no sustituye al T-MEC", "Sheinbaum: tariff deal with the US will not replace the USMCA"], "summary": ["墨西哥總統表示，與美國的雙邊關稅協議是另一項安排，美墨加協定（USMCA）的檢討仍在進行。", "La presidenta afirmó que el acuerdo bilateral es independiente y que la revisión del T-MEC continúa.", "The president said the bilateral deal is separate and the USMCA review is still under way."], "source": "The Rio Times", "url": "https://www.riotimesonline.com/sheinbaum-usmca-review-continues-bilateral-tariff-deal-separate-2026/"}, {"country": "MX", "date": "2026-12-03", "title": ["美墨過渡貿易協議接近達成，雪恩鮑姆表示樂觀", "Sheinbaum, optimista ante un acuerdo comercial interino con EE. UU.", "Sheinbaum optimistic as Mexico and the US near an interim trade deal"], "summary": ["墨方要求調降汽車、鋁、鋼的關稅；美方則希望墨西哥增加投資並擴大進口美國商品。協議文本尚未公布。", "México pide aranceles más bajos para autos, aluminio y acero; EE. UU. busca más inversión e importaciones. Aún no hay texto publicado.", "Mexico wants lower tariffs on cars, aluminium and steel; the US wants more investment and imports. No text has been published yet."], "source": "Mexico News Daily", "url": "https://mexiconewsdaily.com/politics/sheinbaum-us-interim-trade-deal-december-3-mananera/"}, {"country": "MX", "date": "2026-12-03", "title": ["12 月 14–15 日邁阿密 G20 峰會，可能宣布美墨關稅減免", "La cumbre del G20 en Miami (14–15 dic.) podría anunciar alivio arancelario", "G20 summit in Miami, Dec 14–15, could see tariff relief announced"], "summary": ["市場關注美方是否在峰會期間宣布調降對墨西哥汽車與金屬的關稅。", "Se espera saber si EE. UU. anunciará en la cumbre una rebaja de aranceles a autos y metales mexicanos.", "Attention is on whether the US will announce lower tariffs on Mexican cars and metals at the summit."], "source": "U.S. News & World Report", "url": "https://www.usnews.com/news/world/articles/2026-12-03/mexicos-sheinbaum-optimistic-on-us-tariff-relief-on-autos-metals-ahead-of-g20"}, {"country": "MX", "date": "2026-12-02", "title": ["墨西哥要求美方降低汽車與鋼鋁關稅，並豁免未來關稅", "México pide a EE. UU. bajar aranceles a autos y metales y exentarlo de futuros gravámenes", "Mexico asks the US to cut auto and metals tariffs and exempt it from future duties"], "summary": ["墨西哥駐美大使表示，若美方調降 232 條款關稅並給予 301 條款豁免，最快 12 月中可達成協議。", "El embajador en Washington dijo que un acuerdo podría llegar a mediados de diciembre si se reducen los aranceles de la Sección 232 y se exime a México de la 301.", "The ambassador in Washington said a deal could come by mid-December if Section 232 tariffs fall and Mexico is exempted from Section 301."], "source": "Reuters / MarketScreener", "url": "https://www.marketscreener.com/news/mexico-wants-lower-us-autos-metals-tariffs-exemptions-from-future-duties-envoy-says-ce7851dcd18ff726"}, {"country": "AR", "date": "2026-12-04", "title": ["阿根廷央行調查：12 月至明年 5 月預估貿易順差 150 億美元", "Encuesta del BCRA: superávit comercial de US$15.000 millones entre diciembre y mayo", "Central bank survey: US$15 billion trade surplus expected from December to May"], "summary": ["同一調查預估 2026 全年貿易順差約 300 億美元、出口約 1,050 億美元。以上為預測，非實際數字。", "La misma encuesta prevé para 2026 un superávit de unos US$30.000 millones y exportaciones por US$105.000 millones. Son proyecciones.", "The same survey sees a 2026 surplus of about US$30 billion on exports of US$105 billion. These are forecasts."], "source": "The Rio Times", "url": "https://www.riotimesonline.com/argentina-trade-surplus-forecast-may-2027/"}, {"country": "AR", "date": "", "title": ["阿根廷政府將美阿貿易協議送交參議院，目標年底前通過", "El Gobierno envía al Senado el acuerdo comercial con EE. UU. y busca aprobarlo en diciembre", "Government sends US trade deal to the Senate, eyes approval in December"], "summary": ["政府希望在 12 月 31 日前的國會特別會期內完成審議。", "El Ejecutivo busca la aprobación durante las sesiones extraordinarias, que se extienden hasta el 31 de diciembre.", "The government hopes to win approval in extraordinary sessions running until December 31."], "source": "Buenos Aires Times", "url": "https://batimes.com.ar/news/economy/argentinas-government-sends-us-trade-deal-to-senate-eyes-december-approval.phtml"}, {"country": "AR", "date": "", "title": ["阿根廷 9 月經濟產出年減 1.2%，10 月通膨年增 33.1%", "La actividad cae 1,2% interanual en septiembre; la inflación llega a 33,1% en octubre", "Output down 1.2% a year earlier in September; inflation 33.1% in October"], "summary": ["消費疲弱拖累經濟活動，阿根廷同時立法禁止央行印鈔支應政府支出。", "El consumo débil frena la actividad; una nueva ley prohíbe al Banco Central financiar al Tesoro emitiendo dinero.", "Weak consumption weighs on activity; a new law bars the central bank from printing money to fund spending."], "source": "The Rio Times", "url": "https://www.riotimesonline.com/argentina-output-dips-prices-rise-33-percent/"}]}</script>
+
+<section class="band" id="video">
+  <div class="wrap">
+    <h2 data-k="vd_t">一分鐘認識展開國際</h2>
+    <p class="lead" data-k="vd_p">點一下畫面開啟背景音樂，可暫停或切換每一幕。</p>
+    <iframe class="intro" id="intro" src="intro.html" title="展開國際介紹影片" loading="lazy"></iframe>
+  </div>
+</section>
+
+<section class="band alt" id="about">
+  <div class="wrap">
+    <h2 data-k="a_t">打進拉美市場，最難的三件事，我們都替您處理</h2>
+    <p class="lead" data-k="a_p">展開國際是串聯台灣與中南美洲的橋樑公司。食衣住行育樂各行各業，只要對中南美洲有興趣，不論是設廠、開公司、投資，還是旅遊、遊學與學位，我們都能帶您到當地。</p>
+    <div class="grid3">
+      <div class="card"><h3 data-k="p1t">語言不通</h3><p data-k="p1">全程中、西、英翻譯與洽談顧問，產品資料轉成西班牙文，溝通不再卡關。</p></div>
+      <div class="card"><h3 data-k="p2t">法規與通關複雜</h3><p data-k="p2">公司註冊、海關進口、會計與法律顧問一次處理，少走彎路。</p></div>
+      <div class="card"><h3 data-k="p3t">找不到當地買家</h3><p data-k="p3">帶團參展、實地拜訪買家與通路，讓您的產品直接站到客戶面前。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="member">
+  <div class="wrap">
+    <h2 data-k="m_t">加入會員，由周董親自帶團</h2>
+    <p class="lead" data-k="m_p">線上、線下雙管齊下，讓您的產品被中南美洲的買家看見。</p>
+    <div class="two">
+      <div class="track off"><h3><span data-k="off">線下實體推廣</span><small>Offline</small></h3>
+        <ul><li data-k="o1">帶團出國參展</li><li data-k="o2">實地拜訪買家與通路</li><li data-k="o3">產品現場展示與洽談</li></ul></div>
+      <div class="track on"><h3><span data-k="on">線上推廣</span><small>Online</small></h3>
+        <ul><li data-k="n1">產品以西班牙文在官網與社群推廣</li><li data-k="n2">視訊商談，媒合當地買家</li><li data-k="n3">中、西、英行銷資料</li></ul></div>
+    </div>
+    <ol class="steps">
+      <li><b data-k="st1">加入會員</b><span data-k="st1d">選擇適合的會員等級</span></li>
+      <li><b data-k="st2">量身規劃</b><span data-k="st2d">選定目標國家與展覽</span></li>
+      <li><b data-k="st3">帶團出發</b><span data-k="st3d">機票、簽證、攤位、翻譯一起安排</span></li>
+      <li><b data-k="st4">當地洽談</b><span data-k="st4d">會後持續跟進買家</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band alt" id="services">
+  <div class="wrap">
+    <h2 data-k="v_t">十四項專業服務</h2>
+    <p class="lead" data-k="v_p">跨國經營的大小事，一個窗口對接。</p>
+    <div class="svc" id="svc"></div>
+  </div>
+</section>
+
+<section class="band alt" id="members">
+  <div class="wrap">
+    <h2 data-k="mb_t">會員企業</h2>
+    <p class="lead" data-k="mb_p">台灣優質製造，以中文、西班牙文、英文呈現給中南美洲買家。買家對哪一家有興趣，由展開國際為您對接。</p>
+    <div class="cats" id="memCats" role="group" aria-label="分類"></div>
+    <div class="mem" id="memList"></div>
+    <div class="memcta" id="memCta"></div>
+  </div>
+</section>
+
+<section class="band" id="expos">
+  <div class="wrap">
+    <h2 data-k="e_t">2027 墨西哥精選國際展覽</h2>
+    <p class="lead" data-k="e_p">我們規劃帶團參加的展覽，涵蓋工業機械、五金、汽車零件、食品與觀光。展期以主辦單位公布為準。</p>
+    <div class="expo" id="expoList"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap mission">
+    <div>
+      <h2 data-k="mi_t">展開國際搭起一座橋，直通中南美洲的康莊大道</h2>
+      <p class="lead" data-k="mi_p">讓台灣與中南美洲，因為我們而串聯起來。</p>
+    </div>
+    <div class="route">
+      <div><b data-k="r1">台灣</b><span data-k="r1d">從這裡出發</span></div><em>→</em>
+      <div><b data-k="r2">中南美洲</b><span data-k="r2d">五十年深耕</span></div><em>→</em>
+      <div><b data-k="r3">中國大陸</b><span data-k="r3d">下一步拓展</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2 data-k="c_t">立即加入會員，把產品賣進中南美洲</h2>
+      <p class="lead" data-k="c_p">歡迎來電、寫信或加 LINE 洽詢。服務時間：台灣時間 08:00–17:00。</p>
+      <div class="cta"><a class="btn main" href="mailto:info@idac-a.com">info@idac-a.com</a></div>
+    </div>
+    <div class="rows">
+      <div><span class="k">Email</span><span class="v"><a href="mailto:info@idac-a.com">info@idac-a.com</a><br><a href="mailto:memo@idac-a.com">memo@idac-a.com</a></span></div>
+      <div><span class="k" data-k="tw">台灣</span><span class="v"><a href="tel:+886931395144">+886-931-395-144</a><br><a href="tel:+886931394919">+886-931-394-919</a></span></div>
+      <div><span class="k" data-k="mx">墨西哥</span><a href="tel:+525657937210">+52-56-5793-7210</a></div>
+      <div><span class="k" data-k="ar">阿根廷</span><a href="tel:+541144309013">+54-11-4430-9013</a></div>
+      <div><span class="k">LINE</span><a href="https://line.me/ti/p/~afisaco">afisaco</a></div>
+      <div><span class="k">WhatsApp</span><a href="https://wa.me/886931394919">+886-931-394-919</a></div>
+      <div><span class="k">Facebook</span><a href="https://www.facebook.com/asiafabrica">asiafabrica</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:32px">
+  <div class="wrap">
+    <div><b>展開國際有限公司</b><br>IDAC-A Internacional SA de CV</div>
+    <div>展翼國際 · 開拓商機<br>Difundir al Mundo · Explorar el Mercado</div>
+    <div>© 2026 IDAC-A</div>
+  </div>
+</footer>
+
+<script>
+{
+const SVC=[["A","商貿整合","Consultoría Comercial","Trade consulting"],["B","展覽中介","Marketing de Exposiciones","Trade show services"],["C","移民投資","Inversión e Inmigración","Investment & immigration"],["D","翻譯服務","Traducción","Translation"],["E","公司註冊","Instalación de Compañía","Company registration"],["F","工廠設立","Inscripción de Fábrica","Factory setup"],["G","海關進口","Aduana e Importación","Customs & import"],["H","運輸傳送","Transportación y Envío","Shipping & transport"],["I","土地投資","Terrenos e Inversión","Land & investment"],["J","市場調查","Investigación del Mercado","Market research"],["K","會計記帳","Contabilidad","Accounting"],["L","法律顧問","Consultoría Legal","Legal consulting"],["M","遊學學位","Estudio y Licenciatura","Study & degrees"],["N","觀光旅遊","Turismo y Viaje","Tourism & travel"]];
+const PLANS=[
+ {c:"C",pick:0,name:["基礎會員","Miembro Básico","Basic"],who:["先了解拉美市場","Para conocer el mercado","Getting to know the market"],m:"3,000",y:"30,000",save:"6,000",inc:null,trial:["新會員可先體驗 3 個月，NT$9,000，不綁年約","Pruebe 3 meses por NT$9,000, sin contrato anual","Try 3 months for NT$9,000, no annual contract"],
+  f:[["加入第一個月：交付西班牙文公司簡介與產品頁，刊登於官網及社群","Primer mes: perfil de empresa y página de productos en español, publicados en nuestro sitio y redes","First month: Spanish company profile and product page, published on our site and social media"],["每年至少 3 家拉美買家看到您的產品資料","Al menos 3 compradores latinoamericanos reciben su información al año","At least 3 Latin American buyers see your product info each year"],["每月成果報告：曝光、詢價、買家動態","Informe mensual de resultados: visitas, consultas y compradores","Monthly results report: views, inquiries and buyer activity"],["一對一市場諮詢一次（2 小時）","Una asesoría personal de 2 horas","One 2-hour one-on-one consultation"],["帶團參展享 95 折","5% de descuento en misiones a ferias","5% off trade show missions"]]},
+ {c:"B",pick:1,name:["一般會員","Miembro General","Standard"],who:["準備好出海拓銷","Listo para exportar","Ready to export"],m:"10,000",y:"100,000",save:"20,000",inc:["包含 C 級全部內容，再加上：","Todo lo del nivel C, y además:","Everything in C, plus:"],
+  f:[["代辦政府海外參展補助申請（貿易署每個攤位最高補助 NT$12 萬）","Tramitamos su subsidio del gobierno de Taiwán para ferias (hasta NT$120,000 por stand)","We file your Taiwan government trade show subsidy (up to NT$120,000 per booth)"],["每季 1 次視訊商談，每年至少 4 場買家媒合","Una videollamada por trimestre: al menos 4 reuniones con compradores al año","One video meeting per quarter: at least 4 buyer meetings a year"],["產品型錄西班牙文翻譯（10 頁以內）","Traducción al español del catálogo (hasta 10 páginas)","Catalog translated into Spanish (up to 10 pages)"],["一個目標國家的市場調查簡報","Estudio de mercado de un país","Market study for one target country"],["樣品可放在展開國際攤位代為展示","Exhibimos sus muestras en nuestro stand","Your samples shown at our booth"],["帶團參展優先報名，享 9 折","Prioridad y 10% de descuento en misiones","Priority and 10% off trade show missions"]]},
+ {c:"A",pick:0,name:["尊榮會員","Miembro Premium","Premium"],who:["當地設廠、開公司","Para abrir fábrica o empresa","Opening a factory or company"],m:"30,000",y:"300,000",save:"60,000",inc:["包含 B 級全部內容，再加上：","Todo lo del nivel B, y además:","Everything in B, plus:"],
+  f:[["周董親自擔任顧問，每季面談一次，量身規劃市場進入計畫","Memo William Chou lo asesora en persona cada trimestre con un plan a medida","Memo William Chou advises you in person every quarter on a tailored market-entry plan"],["周董每年陪同您到當地實地拜訪一次|（陪同之食宿交通由會員負擔）","Una visita anual al país acompañado por Memo William Chou|(viaje y estancia del acompañamiento a cargo del miembro)","One visit a year with Memo William Chou on the ground|(his travel and stay covered by the member)"],["每年至少 10 場買家或通路面對面會談","Al menos 10 reuniones presenciales con compradores o distribuidores al año","At least 10 face-to-face meetings with buyers or distributors a year"],["公司註冊、設廠、法律、會計諮詢優先處理","Prioridad en registro de empresa, fábrica, asuntos legales y contables","Priority on company registration, factory, legal and accounting"],["帶團參展享 85 折","15% de descuento en misiones a ferias","15% off trade show missions"]]}];
+const EXPOS=[["2月","Feb","Feb","Expo Manufactura","Monterrey","工業製造・自動化","Manufactura y automatización","Manufacturing & automation"],["3月","Mar","Mar","Tianguis Turístico México","Puebla","觀光旅遊","Turismo","Tourism"],["4月","Abr","Apr","Expo ANTAD & Alimentaria","Guadalajara","零售通路・食品飲料","Retail y alimentos","Retail, food & beverage"],["5月","May","May","FABTECH Mexico","Monterrey","金屬加工・焊接","Metalmecánica y soldadura","Metal fabrication & welding"],["6月","Jun","Jun","Expo Pack","Guadalajara","包裝機械","Envase y embalaje","Packaging machinery"],["7月","Jul","Jul","INA PAACE Automechanika","Ciudad de México","汽車零配件","Autopartes","Auto parts"],["9月","Sep","Sep","Expo Nacional Ferretera","Guadalajara","五金・工具・建材","Ferretería y herramientas","Hardware & tools"],["10月","Oct","Oct","Expo CIHAC","Ciudad de México","建築營建","Construcción","Construction"],["待公布","Por anunciar","TBA","Medical Expo México","Guadalajara","醫療器材","Equipo médico","Medical equipment"]];
+const MEMBERS=[
+ /* 新增會員企業：照下面格式加一筆，圖片、影音放在 members 資料夾
+ cat 填：食 衣 住 行 育 樂 其中一個；tier 填 A、B 或 C
+ A 級：照片最多 6 張、影片 3 支（YouTube 連結或 mp4）、音頻 2 段、官網與聯絡方式
+ B 級：照片 3 張、影片 1 支、官網與聯絡方式
+ C 級：只顯示標誌、名稱與產業
+ {cat:"食", tier:"A", logo:"members/abc-logo.png",
+  name:["中文公司名","Nombre en español","English name"],
+  ind:["產業","Sector","Industry"],
+  desc:["中文簡介","Descripción","Description"],
+  photos:["members/abc-1.jpg","members/abc-2.jpg"],
+  videos:["https://www.youtube.com/watch?v=xxxxxxxxxxx"],
+  audios:["members/abc-intro.mp3"],
+  web:"https://www.abc.com.tw", phone:"+886-2-1234-5678", email:"sales@abc.com.tw"},
+ */
+];
+const CATS=[["all","全部","Todas","All"],["食","食品飲料","Alimentos y bebidas","Food & beverage"],["衣","服飾紡織","Moda y textil","Apparel & textile"],["住","居家建材","Hogar y construcción","Home & building"],["行","交通運輸","Transporte y autopartes","Transport & auto parts"],["育","教育培訓","Educación","Education"],["樂","休閒娛樂","Ocio y entretenimiento","Leisure & entertainment"]];
+let CAT="all";
+const MB={
+ zh:{tierA:"尊榮會員",tierB:"一般會員",tierC:"基礎會員",ask:"洽詢這家企業",logo:"公司標誌",name:"您的公司名稱",ind:"產業類別",desc:"中、西、英三語公司簡介，讓拉美買家一眼看懂您的優勢。",pic:"產品照片",tag:"虛位以待",web:"官方網站",contact:"電話・Email",vid:"影片・音頻（最多 3 支影片、2 段音頻）",vid1:"影片（1 支）",slotA:"尊榮會員版位",slotB:"一般會員版位",slotC:"基礎會員版位",descA:"最大版面：公司簡介、6 張產品照片、影片與音頻、官網連結與聯絡方式。",descB:"公司簡介、3 張產品照片、1 支影片、官網連結與聯絡方式。",descC:"公司標誌與名稱。",cta:"加入會員，您的企業就會出現在這裡。",btn:"成為會員企業"},
+ es:{tierA:"Miembro Premium",tierB:"Miembro General",tierC:"Miembro Básico",ask:"Contactar a esta empresa",logo:"Logo",name:"Nombre de su empresa",ind:"Sector",desc:"Presentación en chino, español e inglés para que los compradores latinoamericanos conozcan sus ventajas.",pic:"Foto de producto",tag:"Espacio disponible",web:"Sitio web",contact:"Teléfono・Email",vid:"Videos y audio (hasta 3 videos y 2 audios)",vid1:"Video (1)",slotA:"Espacio Premium",slotB:"Espacio General",slotC:"Espacio Básico",descA:"El espacio más grande: presentación, 6 fotos, videos y audio, sitio web y contacto.",descB:"Presentación, 3 fotos, 1 video, sitio web y contacto.",descC:"Logo y nombre de la empresa.",cta:"Hazte miembro y su empresa aparecerá aquí.",btn:"Ser empresa miembro"},
+ en:{tierA:"Premium Member",tierB:"Standard Member",tierC:"Basic Member",ask:"Contact this company",logo:"Logo",name:"Your company name",ind:"Industry",desc:"A profile in Chinese, Spanish and English so Latin American buyers see your strengths at a glance.",pic:"Product photo",tag:"Space available",web:"Website",contact:"Phone・Email",vid:"Video & audio (up to 3 videos, 2 audio clips)",vid1:"Video (1)",slotA:"Premium listing",slotB:"Standard listing",slotC:"Basic listing",descA:"The largest listing: profile, 6 product photos, video and audio, website and contact details.",descB:"Profile, 3 product photos, 1 video, website and contact details.",descC:"Company logo and name.",cta:"Become a member and your company appears here.",btn:"Become a member company"}};
+const T={
+es:{nav9:"Noticias",nw_t:"Titulares comerciales: México y Argentina",nw_p:"Cada día resumimos aranceles, acuerdos comerciales y economía de América Latina para que elija el mejor momento para exportar.",nw_u:"Actualizado",nw_n:"Resúmenes de noticias públicas; haga clic en el título para leer el original. Las proyecciones son las del medio citado.",nav8:"Video",vd_t:"Conozca IDAC-A en un minuto",vd_p:"Toque la pantalla para activar la música de fondo; puede pausar o cambiar de escena.",nav7:"Empresas miembro",mb_t:"Empresas miembro",mb_p:"Manufactura taiwanesa de calidad, presentada en chino, español e inglés a los compradores de América Latina. Si le interesa alguna, IDAC-A lo pone en contacto.",nav1:"Nosotros",nav2:"Misiones",nav3:"Servicios",nav4:"Membresía",nav5:"Ferias 2027",nav6:"Contacto",h1:"Hecho en Taiwán, rumbo a América Latina",sub:"Un puente comercial con 50 años de experiencia en América Latina. Ferias, fábricas y nuevas empresas: llevamos a las compañías de Taiwán a vender en México, Centro y Sudamérica.",cta1:"Hazte miembro",cta2:"Contáctenos",s1:"años de experiencia en América Latina",s2:"servicios en un solo lugar",s3:"oficinas: Taiwán, México, Argentina",s4:"idiomas: chino, español, inglés",a_t:"Lo más difícil de entrar a América Latina, lo resolvemos por usted",a_p:"IDAC-A es una empresa puente entre Taiwán y América Latina. Alimentos, moda, vivienda, transporte, educación o entretenimiento: si su empresa quiere abrir fábrica, empresa, invertir, viajar o estudiar en la región, lo llevamos.",p1t:"El idioma",p1:"Traducción y asesoría en chino, español e inglés durante todo el proceso, y su material en español.",p2t:"Leyes y aduanas",p2:"Registro de empresa, importación, contabilidad y asesoría legal, todo en un solo lugar.",p3t:"Encontrar compradores",p3:"Misiones a ferias y visitas a compradores y distribuidores para poner su producto frente al cliente.",m_t:"Misiones comerciales dirigidas por nuestro presidente, Memo William Chou",m_p:"En línea y en persona, para que los compradores de América Latina conozcan su producto.",off:"Promoción presencial",o1:"Misiones a ferias internacionales",o2:"Visitas a compradores y distribuidores",o3:"Exhibición y negociación en sitio",on:"Promoción en línea",n1:"Promoción de sus productos en español en web y redes",n2:"Videollamadas con compradores locales",n3:"Material comercial en chino, español e inglés",st1:"Hágase miembro",st1d:"Elija su nivel de membresía",st2:"Plan a medida",st2d:"País objetivo y ferias",st3:"Viaje en grupo",st3d:"Vuelos, visas, stand y traducción",st4:"Negociación local",st4d:"Seguimiento con compradores",v_t:"Catorce servicios profesionales",v_p:"Todo lo que necesita para operar en otro país, con un solo contacto.",pl_t:"Membresía",pl_p:"No vendemos solo servicios, entregamos resultados: cada nivel indica cuántos compradores le presentamos, y verá resultados desde el primer mes. Pago mensual; al pagar el año completo, dos meses gratis.",pl_n:"Precios en nuevos dólares taiwaneses (NT$). Vuelos, hospedaje, stand y traducción de misiones y visitas se cotizan aparte o corren por cuenta del miembro; los miembros reciben descuentos y prioridad según su nivel. Montos y requisitos de subsidios según el anuncio oficial de cada año.",g_t:"Garantía de resultados",g_p:"Cada nivel indica cuántos compradores le presentamos en el año. Si no lo cumplimos, extendemos su membresía 3 meses sin costo. Cada mes recibe un informe con visitas, consultas y reuniones.",e_t:"Ferias internacionales en México 2027",e_p:"Ferias en las que planeamos llevar misiones: maquinaria, ferretería, autopartes, alimentos y turismo. Fechas sujetas a confirmación del organizador.",mi_t:"IDAC-A tiende el puente: el camino directo hacia América Latina",mi_p:"Unimos a Taiwán y América Latina.",r1:"Taiwán",r1d:"El punto de partida",r2:"América Latina",r2d:"50 años de experiencia",r3:"China continental",r3d:"El siguiente paso",c_t:"Hágase miembro y venda en América Latina",c_p:"Llámenos, escríbanos o agréguenos en LINE. Horario: 08:00–17:00, hora de Taiwán.",tw:"Taiwán",mx:"México",ar:"Argentina",month:"/mes",year:"Pago anual NT$",save:"Ahorra NT$",tag:"La más elegida"},
+en:{nav9:"Headlines",nw_t:"Trade headlines: Mexico and Argentina",nw_p:"Each day we sum up tariffs, trade deals and economic news from Latin America so you can time your move.",nw_u:"Updated",nw_n:"Summaries of public news reports; click a headline to read the original. Forecasts are as reported by the source.",nav8:"Video",vd_t:"IDAC-A in one minute",vd_p:"Tap the screen to start the music; pause or change scenes any time.",nav7:"Members",mb_t:"Member companies",mb_p:"Quality Taiwanese manufacturers, presented in Chinese, Spanish and English to Latin American buyers. Interested in one? IDAC-A connects you.",nav1:"About",nav2:"Missions",nav3:"Services",nav4:"Membership",nav5:"2027 Shows",nav6:"Contact",h1:"Made in Taiwan, headed for Latin America",sub:"A trade bridge with 50 years of experience in Latin America. From trade shows to factories and new companies, we take Taiwanese businesses into Mexico, Central and South America.",cta1:"Become a member",cta2:"Contact us",s1:"years of experience in Latin America",s2:"services under one roof",s3:"offices: Taiwan, Mexico, Argentina",s4:"languages: Chinese, Spanish, English",a_t:"The three hardest parts of entering Latin America, handled for you",a_p:"IDAC-A is a bridge company linking Taiwan and Latin America. Food, apparel, housing, transport, education or entertainment: if you want to open a factory or company, invest, travel or study there, we take you.",p1t:"Language",p1:"Chinese, Spanish and English interpreting and negotiation support throughout, with your materials in Spanish.",p2t:"Rules and customs",p2:"Company registration, import customs, accounting and legal advice, all in one place.",p3t:"Finding buyers",p3:"Trade show missions and visits to buyers and distributors put your product in front of customers.",m_t:"Missions led in person by our chairman, Memo William Chou",m_p:"Online and in person, so Latin American buyers see your products.",off:"In-person promotion",o1:"Group missions to trade shows",o2:"Visits to buyers and distributors",o3:"On-site product showcases and meetings",on:"Online promotion",n1:"Your products promoted in Spanish on our site and social media",n2:"Video meetings with local buyers",n3:"Sales materials in Chinese, Spanish and English",st1:"Join",st1d:"Choose your membership level",st2:"Plan",st2d:"Pick target countries and shows",st3:"Travel together",st3d:"Flights, visas, booth and interpreters arranged",st4:"Meet buyers",st4d:"Follow-up after the show",v_t:"Fourteen professional services",v_p:"Everything it takes to do business abroad, through one contact.",pl_t:"Membership",pl_p:"We deliver results, not just services: every level states how many buyers we put you in front of, and you see results from the first month. Billed monthly; pay for the year up front and get two months free.",pl_n:"Prices in New Taiwan dollars (NT$). Flights, hotels, booths and interpreters for missions and visits are quoted separately or paid by the member; members get discounts and priority by level. Subsidy amounts and eligibility follow each year's official government notice.",g_t:"Results guarantee",g_p:"Every level states how many buyers we arrange for you each year. If we fall short, your membership is extended 3 months free. Every month you get a report on views, inquiries and meetings.",e_t:"Selected international trade shows in Mexico, 2027",e_p:"Shows we plan to lead missions to: machinery, hardware, auto parts, food and tourism. Dates subject to the organizers' confirmation.",mi_t:"IDAC-A builds the bridge: your open road into Latin America",mi_p:"Connecting Taiwan and Latin America.",r1:"Taiwan",r1d:"Where we start",r2:"Latin America",r2d:"50 years on the ground",r3:"Mainland China",r3d:"Our next step",c_t:"Become a member and sell into Latin America",c_p:"Call, email or add us on LINE. Hours: 08:00–17:00 Taiwan time.",tw:"Taiwan",mx:"Mexico",ar:"Argentina",month:"/mo",year:"Paid yearly NT$",save:"Save NT$",tag:"Most popular"}};
+const zh={month:"/ 月",year:"年繳 NT$",save:"省 NT$",tag:"最多企業選擇"};
+const els=[...document.querySelectorAll("[data-k]")];
+els.forEach(e=>e.dataset.zh=e.textContent);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let L="zh";
+function render(){
+  const i={zh:0,es:1,en:2}[L], tx=L==="zh"?zh:T[L];
+  els.forEach(e=>{e.textContent=L==="zh"?e.dataset.zh:(T[L][e.dataset.k]??e.dataset.zh)});
+  document.documentElement.lang=L==="zh"?"zh-Hant":L;
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
+  document.getElementById("svc").innerHTML=SVC.map(s=>`<div><i>${s[0]}</i><span>${esc(s[1+i])}${i?"":`<small>${esc(s[2])}</small>`}</span></div>`).join("");
+  if(document.getElementById("planList"))document.getElementById("planList").innerHTML=PLANS.map(p=>`<div class="plan${p.pick?" pick":""}">${p.pick?`<span class="tag">${esc(tx.tag)}</span>`:""}<h3><i>${p.c}</i>${esc(p.name[i])}</h3><p class="who">${esc(p.who[i])}</p><div class="price">NT$${p.m}<small> ${esc(tx.month)}</small></div><div class="yr"><b>${esc(tx.year)}${p.y}</b><br><span>${esc(tx.save)}${p.save}</span></div>${p.inc?`<p class="inc">${esc(p.inc[i])}</p>`:""}<ul>${p.f.map(f=>{const [a,b]=f[i].split("|");return `<li>${esc(a)}${b?` <small class="fn">${esc(b)}</small>`:""}</li>`}).join("")}</ul>${p.trial?`<p class="trial">${esc(p.trial[i])}</p>`:""}</div>`).join("");
+  const mb=MB[L], order={A:0,B:1,C:2};
+  const LIM={A:{pic:6,vid:3,aud:2,link:1},B:{pic:3,vid:1,aud:0,link:1},C:{pic:0,vid:0,aud:0,link:0}};
+  const media=u=>{const y=String(u).match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/);return y?`<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/${y[1]}" title="video" loading="lazy" allowfullscreen></iframe></div>`:`<video class="vid" controls preload="none" src="${esc(u)}"></video>`};
+  const card=m=>{const t=LIM[m.tier]||LIM.C;const nm=m.name[i]||m.name[0];
+    let h=`<div class="mc t${(m.tier||"C").toLowerCase()}"><div class="top"><img class="logo" src="${esc(m.logo)}" alt=""><div><h3>${esc(nm)}</h3><div class="ind">${esc((m.ind||[])[i]||"")}</div></div></div><span class="tier${m.tier==="A"?" a":""}">${esc(mb["tier"+(m.tier||"C")])}</span>`;
+    if(m.tier!=="C"&&m.desc)h+=`<p>${esc(m.desc[i]||m.desc[0])}</p>`;
+    const ph=(m.photos||[]).slice(0,t.pic);if(ph.length)h+=`<div class="pics">${ph.map(x=>`<img src="${esc(x)}" alt="" loading="lazy">`).join("")}</div>`;
+    (m.videos||[]).slice(0,t.vid).forEach(v=>h+=media(v));
+    (m.audios||[]).slice(0,t.aud).forEach(v=>h+=`<audio controls preload="none" src="${esc(v)}"></audio>`);
+    if(t.link){const r=[];if(m.web)r.push(`<a href="${esc(m.web)}" target="_blank" rel="noopener">${esc(mb.web)}</a>`);if(m.phone)r.push(`<a href="tel:${esc(m.phone.replace(/[^+\d]/g,""))}">${esc(m.phone)}</a>`);if(m.email)r.push(`<a href="mailto:${esc(m.email)}">${esc(m.email)}</a>`);if(r.length)h+=`<div class="links">${r.join("")}</div>`;}
+    h+=`<a class="btn ghost ask" href="mailto:info@idac-a.com?subject=${encodeURIComponent(m.name[2]||m.name[0])}">${esc(mb.ask)}</a></div>`;return h};
+  const memHTML=MEMBERS.filter(m=>CAT==="all"||m.cat===CAT).sort((a,b)=>(order[a.tier]??3)-(order[b.tier]??3)).map(card).join("");
+  const box=(n,k)=>`<div class="pics">${`<div class="box">${esc(mb.pic)}</div>`.repeat(n)}</div>`;
+  const phA=`<div class="mc ph ta"><div class="top"><div class="logo box">${esc(mb.logo)}</div><div><h3>${esc(mb.name)}</h3><div class="ind">${esc(mb.ind)}</div></div></div><span class="tier a">${esc(mb.slotA)}</span><p>${esc(mb.descA)}</p>${box(6)}<div class="vid box">${esc(mb.vid)}</div><div class="links"><span>${esc(mb.web)}</span><span>${esc(mb.contact)}</span></div></div>`;
+  const phB=`<div class="mc ph"><div class="top"><div class="logo box">${esc(mb.logo)}</div><div><h3>${esc(mb.name)}</h3><div class="ind">${esc(mb.ind)}</div></div></div><span class="tier">${esc(mb.slotB)}</span><p>${esc(mb.descB)}</p>${box(3)}<div class="vid box">${esc(mb.vid1)}</div><div class="links"><span>${esc(mb.web)}</span><span>${esc(mb.contact)}</span></div></div>`;
+  const phC=`<div class="mc ph"><div class="top"><div class="logo box">${esc(mb.logo)}</div><div><h3>${esc(mb.name)}</h3><div class="ind">${esc(mb.ind)}</div></div></div><span class="tier">${esc(mb.slotC)}</span><p>${esc(mb.descC)}</p></div>`;
+  document.getElementById("memCats").innerHTML=CATS.map(c=>{const n=c[0]==="all"?MEMBERS.length:MEMBERS.filter(m=>m.cat===c[0]).length;return `<button type="button" data-c="${c[0]}" aria-pressed="${CAT===c[0]}">${c[0]==="all"?"":`<b>${c[0]}</b>`}${esc(c[1+i])}${n?` <small>${n}</small>`:""}</button>`}).join("");
+  document.querySelectorAll("#memCats button").forEach(b=>b.onclick=()=>{CAT=b.dataset.c;render()});
+  const shown=MEMBERS.filter(m=>CAT==="all"||m.cat===CAT).length;
+  document.getElementById("memList").innerHTML=memHTML+(shown?"":phA+phB+phC);
+  document.getElementById("memCta").innerHTML=`<p>${esc(mb.cta)}</p><a class="btn main" href="#contact">${esc(mb.btn)}</a>`;
+  document.getElementById("expoList").innerHTML=EXPOS.map(e=>`<div><span class="m">${esc(e[i])}</span><span class="n">${esc(e[3])}</span><span class="c">${esc(e[4])}</span><span class="k">${esc(e[5+i])}</span></div>`).join("");
+  draw();
+  if(typeof renderNews==="function")try{renderNews()}catch(e){}
+}
+const fig=document.getElementById("map");
+function draw(){
+  const W=fig.clientWidth,H=fig.clientHeight; if(!W) return;
+  const nm={zh:["台灣","墨西哥","阿根廷","太平洋"],es:["Taiwán","México","Argentina","Océano Pacífico"],en:["Taiwan","Mexico","Argentina","Pacific Ocean"]}[L];
+  const tw=[W*.86,H*.34], mx=[W*.2,H*.42], ar=[W*.3,H*.88];
+  const cx=(tw[0]+mx[0])/2, cy=Math.min(tw[1],mx[1])-H*.32;
+  let g="";
+  for(let k=1;k<=6;k++){const rx=W*.55*k/6;g+=`<ellipse cx="${W/2}" cy="${H*1.25}" rx="${rx}" ry="${H*1.05}" fill="none" stroke="#2a2318" stroke-width="1"/>`;}
+  for(let k=1;k<=5;k++){g+=`<line x1="0" x2="${W}" y1="${H*k/6}" y2="${H*k/6}" stroke="#1f1a12" stroke-width="1"/>`;}
+  let s=7,dots="";for(let k=0;k<70;k++){s=s*16807%2147483647;const x=s%W;s=s*16807%2147483647;const y=s%H;dots+=`<circle cx="${x}" cy="${y}" r="${(s%3)/2+.4}" fill="#d9b25f" opacity="${.15+(s%5)/14}"/>`;}
+  const p1=`M${tw[0]},${tw[1]} Q${cx},${cy} ${mx[0]},${mx[1]}`;
+  const p2=`M${mx[0]},${mx[1]} Q${mx[0]-W*.05},${(mx[1]+ar[1])/2} ${ar[0]},${ar[1]}`;
+  const city=(p,n,anchor,dy)=>`<circle cx="${p[0]}" cy="${p[1]}" r="20" fill="#d9b25f" opacity=".14"/><circle cx="${p[0]}" cy="${p[1]}" r="7" fill="#f3d58f"/><text x="${p[0]+(anchor==="end"?-16:16)}" y="${p[1]+dy}" text-anchor="${anchor}" font-size="${W<520?16:20}" font-weight="700" fill="#f3eee4" font-family="Noto Sans TC,sans-serif" style="paint-order:stroke;stroke:#0c0b09;stroke-width:5px">${esc(n)}</text>`;
+  fig.innerHTML=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true"><defs><linearGradient id="gl" x1="1" x2="0"><stop offset="0" stop-color="#f3d58f"/><stop offset="1" stop-color="#b8893a"/></linearGradient></defs>${g}${dots}
+  <text x="${W/2}" y="${H*.7}" text-anchor="middle" font-size="${W<520?13:15}" letter-spacing="4" fill="#5d5240" font-family="Noto Sans TC,sans-serif">${esc(nm[3])}</text>
+  <path d="${p1}" fill="none" stroke="url(#gl)" stroke-width="3"/><path d="${p2}" fill="none" stroke="#d9b25f" stroke-width="2.5" stroke-dasharray="2 9" stroke-linecap="round"/>
+  <circle class="tok" r="6" fill="#fff"><animateMotion dur="6s" repeatCount="indefinite" path="${p1}"/></circle>
+  ${city(tw,nm[0],"end",34)}${city(mx,nm[1],"start",-14)}${city(ar,nm[2],"start",6)}</svg>`;
+}
+
+/* daily trade headlines: news.json beside the page, with the copy embedded below as a fallback */
+let NEWS={updated:"",items:[]},NC="all";
+try{NEWS=JSON.parse(document.getElementById("newsSeed").textContent)}catch(e){}
+function renderNews(){
+  const i={zh:0,es:1,en:2}[L],C={all:["全部","Todos","All"],MX:["墨西哥","México","Mexico"],AR:["阿根廷","Argentina","Argentina"]};
+  document.getElementById("newsDate").textContent=NEWS.updated||"";
+  document.getElementById("newsTabs").innerHTML=Object.keys(C).map(k=>{const n=k==="all"?NEWS.items.length:NEWS.items.filter(x=>x.country===k).length;return `<button type="button" data-n="${k}" aria-pressed="${NC===k}">${esc(C[k][i])} <small>${n}</small></button>`}).join("");
+  document.querySelectorAll("#newsTabs button").forEach(b=>b.onclick=()=>{NC=b.dataset.n;renderNews()});
+  const its=NEWS.items.filter(x=>NC==="all"||x.country===NC).slice().sort((a,b)=>(b.date||"").localeCompare(a.date||""));
+  const wk=["本週","Esta semana","This week"][i];
+  document.getElementById("newsList").innerHTML=its.map(x=>{const u=/^https?:\/\//.test(x.url||"")?x.url:"#";return `<article class="ni"><div class="meta"><span class="flag ${x.country==="AR"?"ar":""}">${esc(C[x.country]?C[x.country][i]:x.country)}</span><span>${esc(x.date||wk)}</span></div><h3><a href="${esc(u)}" target="_blank" rel="noopener">${esc((x.title||[])[i]||(x.title||[])[0]||"")}</a></h3><p>${esc((x.summary||[])[i]||(x.summary||[])[0]||"")}</p><span class="src">${esc(x.source||"")}</span></article>`}).join("");
+}
+fetch("news.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{if(d&&Array.isArray(d.items)){NEWS=d;renderNews()}}).catch(()=>{});
+const ro=new ResizeObserver(draw);ro.observe(fig);
+const intro=document.getElementById("intro");
+window.addEventListener("message",e=>{const h=e.data&&e.data.idacIntroH;if(e.source===intro.contentWindow&&h>100){intro.style.aspectRatio="auto";intro.style.height=Math.ceil(h)+"px"}});
+const tellIntro=()=>{try{intro.contentWindow.postMessage({idacLang:L},"*")}catch(e){}};
+intro.addEventListener("load",tellIntro);
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{L=b.dataset.l;try{localStorage.setItem("idac-lang",L)}catch(e){}render();tellIntro()}));
+try{const s=localStorage.getItem("idac-lang");if(s&&(s==="es"||s==="en"||s==="zh"))L=s}catch(e){}
+render();
+}
+</script>
+</body>
+</html>
