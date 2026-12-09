@@ -181,6 +181,7 @@ footer b{font-family:"Noto Serif TC",serif;color:var(--gold2);font-size:18px}
       <a href="#about" data-k="nav1">關於我們</a>
       <a href="#member" data-k="nav2">會員帶團</a>
       <a href="#services" data-k="nav3">服務項目</a>
+      <a href="#plans" data-k="nav4">會員方案</a>
       <a href="#members" data-k="nav7">會員企業</a>
       <a href="#expos" data-k="nav5">2027 展覽</a>
       <a href="#contact" data-k="nav6">聯絡我們</a>
@@ -199,7 +200,7 @@ footer b{font-family:"Noto Serif TC",serif;color:var(--gold2);font-size:18px}
     <h1 data-k="h1">台灣製造，走進拉丁美洲</h1>
     <p class="lead" data-k="sub">深耕中南美洲 50 年的跨國商貿橋樑。從參展、設廠到開公司，我們帶台灣企業把產品賣進墨西哥與中南美洲。</p>
     <div class="cta">
-      <a class="btn main" href="#contact" data-k="cta1">加入會員</a>
+      <a class="btn main" href="#plans" data-k="cta1">加入會員</a>
       <a class="btn ghost" href="#contact" data-k="cta2">聯絡我們</a>
     </div>
     <div class="fig" id="map" role="img" aria-label="台灣到墨西哥與中南美洲的貿易航線"></div>
@@ -273,6 +274,15 @@ footer b{font-family:"Noto Serif TC",serif;color:var(--gold2);font-size:18px}
   </div>
 </section>
 
+<section class="band" id="plans">
+  <div class="wrap">
+    <h2 data-k="pl_t">會員方案</h2>
+    <p class="lead" data-k="pl_p">我們不只賣服務，我們交出成果：每一級都寫明買家數量，加入第一個月就看得到成績。按月繳費，年繳一次付清享 2 個月優惠。</p>
+    <div class="plans" id="planList"></div>
+    <div class="guar"><b data-k="g_t">成果保證</b><p data-k="g_p">每個等級都寫明一年內為您安排的買家數量。一年內沒有達到約定數量，會籍免費延長 3 個月。每月寄給您成果報告，曝光、詢價、買家會談一目了然。</p></div>
+    <p class="note" data-k="pl_n">價格以新台幣計。帶團參展與當地拜訪的機票、住宿、攤位、翻譯等實際費用另行報價或由會員自付，會員依等級享有折扣與優先權。政府補助金額與資格以當年度政府公告為準。</p>
+  </div>
+</section>
 <section class="band alt" id="members">
   <div class="wrap">
     <h2 data-k="mb_t">會員企業</h2>
@@ -401,7 +411,7 @@ function render(){
   document.querySelectorAll("#memCats button").forEach(b=>b.onclick=()=>{CAT=b.dataset.c;render()});
   const shown=MEMBERS.filter(m=>CAT==="all"||m.cat===CAT).length;
   document.getElementById("memList").innerHTML=memHTML+(shown?"":phA+phB+phC);
-  document.getElementById("memCta").innerHTML=`<p>${esc(mb.cta)}</p><a class="btn main" href="#contact">${esc(mb.btn)}</a>`;
+  document.getElementById("memCta").innerHTML=`<p>${esc(mb.cta)}</p><a class="btn main" href="#plans">${esc(mb.btn)}</a>`;
   document.getElementById("expoList").innerHTML=EXPOS.map(e=>`<div><span class="m">${esc(e[i])}</span><span class="n">${esc(e[3])}</span><span class="c">${esc(e[4])}</span><span class="k">${esc(e[5+i])}</span></div>`).join("");
   draw();
   if(typeof renderNews==="function")try{renderNews()}catch(e){}
