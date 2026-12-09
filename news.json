@@ -1,33 +1,149 @@
 {
-  "updated": "2026-12-09",
-  "items": [
-    {"country": "MX", "date": "2026-12-04",
-     "title": ["雪恩鮑姆：美墨關稅協議不會取代 USMCA", "Sheinbaum: el acuerdo arancelario con EE. UU. no sustituye al T-MEC", "Sheinbaum: tariff deal with the US will not replace the USMCA"],
-     "summary": ["墨西哥總統表示，與美國的雙邊關稅協議是另一項安排，美墨加協定（USMCA）的檢討仍在進行。", "La presidenta afirmó que el acuerdo bilateral es independiente y que la revisión del T-MEC continúa.", "The president said the bilateral deal is separate and the USMCA review is still under way."],
-     "source": "The Rio Times", "url": "https://www.riotimesonline.com/sheinbaum-usmca-review-continues-bilateral-tariff-deal-separate-2026/"},
-    {"country": "MX", "date": "2026-12-03",
-     "title": ["美墨過渡貿易協議接近達成，雪恩鮑姆表示樂觀", "Sheinbaum, optimista ante un acuerdo comercial interino con EE. UU.", "Sheinbaum optimistic as Mexico and the US near an interim trade deal"],
-     "summary": ["墨方要求調降汽車、鋁、鋼的關稅；美方則希望墨西哥增加投資並擴大進口美國商品。協議文本尚未公布。", "México pide aranceles más bajos para autos, aluminio y acero; EE. UU. busca más inversión e importaciones. Aún no hay texto publicado.", "Mexico wants lower tariffs on cars, aluminium and steel; the US wants more investment and imports. No text has been published yet."],
-     "source": "Mexico News Daily", "url": "https://mexiconewsdaily.com/politics/sheinbaum-us-interim-trade-deal-december-3-mananera/"},
-    {"country": "MX", "date": "2026-12-03",
-     "title": ["12 月 14–15 日邁阿密 G20 峰會，可能宣布美墨關稅減免", "La cumbre del G20 en Miami (14–15 dic.) podría anunciar alivio arancelario", "G20 summit in Miami, Dec 14–15, could see tariff relief announced"],
-     "summary": ["市場關注美方是否在峰會期間宣布調降對墨西哥汽車與金屬的關稅。", "Se espera saber si EE. UU. anunciará en la cumbre una rebaja de aranceles a autos y metales mexicanos.", "Attention is on whether the US will announce lower tariffs on Mexican cars and metals at the summit."],
-     "source": "U.S. News & World Report", "url": "https://www.usnews.com/news/world/articles/2026-12-03/mexicos-sheinbaum-optimistic-on-us-tariff-relief-on-autos-metals-ahead-of-g20"},
-    {"country": "MX", "date": "2026-12-02",
-     "title": ["墨西哥要求美方降低汽車與鋼鋁關稅，並豁免未來關稅", "México pide a EE. UU. bajar aranceles a autos y metales y exentarlo de futuros gravámenes", "Mexico asks the US to cut auto and metals tariffs and exempt it from future duties"],
-     "summary": ["墨西哥駐美大使表示，若美方調降 232 條款關稅並給予 301 條款豁免，最快 12 月中可達成協議。", "El embajador en Washington dijo que un acuerdo podría llegar a mediados de diciembre si se reducen los aranceles de la Sección 232 y se exime a México de la 301.", "The ambassador in Washington said a deal could come by mid-December if Section 232 tariffs fall and Mexico is exempted from Section 301."],
-     "source": "Reuters / MarketScreener", "url": "https://www.marketscreener.com/news/mexico-wants-lower-us-autos-metals-tariffs-exemptions-from-future-duties-envoy-says-ce7851dcd18ff726"},
-    {"country": "AR", "date": "2026-12-04",
-     "title": ["阿根廷央行調查：12 月至明年 5 月預估貿易順差 150 億美元", "Encuesta del BCRA: superávit comercial de US$15.000 millones entre diciembre y mayo", "Central bank survey: US$15 billion trade surplus expected from December to May"],
-     "summary": ["同一調查預估 2026 全年貿易順差約 300 億美元、出口約 1,050 億美元。以上為預測，非實際數字。", "La misma encuesta prevé para 2026 un superávit de unos US$30.000 millones y exportaciones por US$105.000 millones. Son proyecciones.", "The same survey sees a 2026 surplus of about US$30 billion on exports of US$105 billion. These are forecasts."],
-     "source": "The Rio Times", "url": "https://www.riotimesonline.com/argentina-trade-surplus-forecast-may-2027/"},
-    {"country": "AR", "date": "",
-     "title": ["阿根廷政府將美阿貿易協議送交參議院，目標年底前通過", "El Gobierno envía al Senado el acuerdo comercial con EE. UU. y busca aprobarlo en diciembre", "Government sends US trade deal to the Senate, eyes approval in December"],
-     "summary": ["政府希望在 12 月 31 日前的國會特別會期內完成審議。", "El Ejecutivo busca la aprobación durante las sesiones extraordinarias, que se extienden hasta el 31 de diciembre.", "The government hopes to win approval in extraordinary sessions running until December 31."],
-     "source": "Buenos Aires Times", "url": "https://batimes.com.ar/news/economy/argentinas-government-sends-us-trade-deal-to-senate-eyes-december-approval.phtml"},
-    {"country": "AR", "date": "",
-     "title": ["阿根廷 9 月經濟產出年減 1.2%，10 月通膨年增 33.1%", "La actividad cae 1,2% interanual en septiembre; la inflación llega a 33,1% en octubre", "Output down 1.2% a year earlier in September; inflation 33.1% in October"],
-     "summary": ["消費疲弱拖累經濟活動，阿根廷同時立法禁止央行印鈔支應政府支出。", "El consumo débil frena la actividad; una nueva ley prohíbe al Banco Central financiar al Tesoro emitiendo dinero.", "Weak consumption weighs on activity; a new law bars the central bank from printing money to fund spending."],
-     "source": "The Rio Times", "url": "https://www.riotimesonline.com/argentina-output-dips-prices-rise-33-percent/"}
-  ]
+ "updated": "2026-12-09",
+ "items": [
+  {
+   "country": "MX",
+   "date": "2026-12-04",
+   "title": [
+    "雪恩鮑姆：美墨關稅協議不會取代 USMCA",
+    "Sheinbaum: el acuerdo arancelario con EE. UU. no sustituye al T-MEC",
+    "Sheinbaum: tariff deal with the US will not replace the USMCA"
+   ],
+   "summary": [
+    "墨西哥總統表示，與美國的雙邊關稅協議是另一項安排，美墨加協定（USMCA）的檢討仍在進行。",
+    "La presidenta afirmó que el acuerdo bilateral es independiente y que la revisión del T-MEC continúa.",
+    "The president said the bilateral deal is separate and the USMCA review is still under way."
+   ],
+   "source": "The Rio Times",
+   "url": "https://www.riotimesonline.com/sheinbaum-usmca-review-continues-bilateral-tariff-deal-separate-2026/"
+  },
+  {
+   "country": "MX",
+   "date": "2026-12-03",
+   "title": [
+    "美墨過渡貿易協議接近達成，雪恩鮑姆表示樂觀",
+    "Sheinbaum, optimista ante un acuerdo comercial interino con EE. UU.",
+    "Sheinbaum optimistic as Mexico and the US near an interim trade deal"
+   ],
+   "summary": [
+    "墨方要求調降汽車、鋁、鋼的關稅；美方則希望墨西哥增加投資並擴大進口美國商品。協議文本尚未公布。",
+    "México pide aranceles más bajos para autos, aluminio y acero; EE. UU. busca más inversión e importaciones. Aún no hay texto publicado.",
+    "Mexico wants lower tariffs on cars, aluminium and steel; the US wants more investment and imports. No text has been published yet."
+   ],
+   "source": "Mexico News Daily",
+   "url": "https://mexiconewsdaily.com/politics/sheinbaum-us-interim-trade-deal-december-3-mananera/"
+  },
+  {
+   "country": "MX",
+   "date": "2026-12-03",
+   "title": [
+    "12 月 14–15 日邁阿密 G20 峰會，可能宣布美墨關稅減免",
+    "La cumbre del G20 en Miami (14–15 dic.) podría anunciar alivio arancelario",
+    "G20 summit in Miami, Dec 14–15, could see tariff relief announced"
+   ],
+   "summary": [
+    "市場關注美方是否在峰會期間宣布調降對墨西哥汽車與金屬的關稅。",
+    "Se espera saber si EE. UU. anunciará en la cumbre una rebaja de aranceles a autos y metales mexicanos.",
+    "Attention is on whether the US will announce lower tariffs on Mexican cars and metals at the summit."
+   ],
+   "source": "U.S. News & World Report",
+   "url": "https://www.usnews.com/news/world/articles/2026-12-03/mexicos-sheinbaum-optimistic-on-us-tariff-relief-on-autos-metals-ahead-of-g20"
+  },
+  {
+   "country": "MX",
+   "date": "2026-12-02",
+   "title": [
+    "墨西哥央行上調 2026 年經濟成長預測至 1.9%",
+    "Banxico eleva a 1,9% su pronóstico de crecimiento para 2026",
+    "Banxico raises its 2026 growth forecast to 1.9%"
+   ],
+   "summary": [
+    "央行將今年成長預測由 1.5% 上調至 1.9%（預測值），但警告 USMCA 不確定性將使投資持續疲弱；美墨貿易協議的期待帶動披索回穩。",
+    "El banco central subió su previsión de 1,5% a 1,9% (proyección), aunque advirtió que la incertidumbre del T-MEC mantendrá débil la inversión; el peso se apoyó en la expectativa de un acuerdo con EE. UU.",
+    "The central bank lifted its forecast from 1.5% to 1.9% (a projection) but warned USMCA uncertainty will keep investment weak; hopes for a US trade deal supported the peso."
+   ],
+   "source": "FXStreet",
+   "url": "https://www.fxstreet.com/news/mexican-peso-rallies-on-trade-deal-hopes-upgraded-gdp-forecasts-202612022227"
+  },
+  {
+   "country": "MX",
+   "date": "2026-12-02",
+   "title": [
+    "墨西哥要求美方降低汽車與鋼鋁關稅，並豁免未來關稅",
+    "México pide a EE. UU. bajar aranceles a autos y metales y exentarlo de futuros gravámenes",
+    "Mexico asks the US to cut auto and metals tariffs and exempt it from future duties"
+   ],
+   "summary": [
+    "墨西哥駐美大使表示，若美方調降 232 條款關稅並給予 301 條款豁免，最快 12 月中可達成協議。",
+    "El embajador en Washington dijo que un acuerdo podría llegar a mediados de diciembre si se reducen los aranceles de la Sección 232 y se exime a México de la 301.",
+    "The ambassador in Washington said a deal could come by mid-December if Section 232 tariffs fall and Mexico is exempted from Section 301."
+   ],
+   "source": "Reuters / MarketScreener",
+   "url": "https://www.marketscreener.com/news/mexico-wants-lower-us-autos-metals-tariffs-exemptions-from-future-duties-envoy-says-ce7851dcd18ff726"
+  },
+  {
+   "country": "AR",
+   "date": "2026-12-04",
+   "title": [
+    "阿根廷央行調查：12 月至明年 5 月預估貿易順差 150 億美元",
+    "Encuesta del BCRA: superávit comercial de US$15.000 millones entre diciembre y mayo",
+    "Central bank survey: US$15 billion trade surplus expected from December to May"
+   ],
+   "summary": [
+    "同一調查預估 2026 全年貿易順差約 300 億美元、出口約 1,050 億美元。以上為預測，非實際數字。",
+    "La misma encuesta prevé para 2026 un superávit de unos US$30.000 millones y exportaciones por US$105.000 millones. Son proyecciones.",
+    "The same survey sees a 2026 surplus of about US$30 billion on exports of US$105 billion. These are forecasts."
+   ],
+   "source": "The Rio Times",
+   "url": "https://www.riotimesonline.com/argentina-trade-surplus-forecast-may-2027/"
+  },
+  {
+   "country": "AR",
+   "date": "2026-12-02",
+   "title": [
+    "米雷伊：RIGI 已核准 32 項投資案、金額 1,310 億美元",
+    "Milei destacó 32 proyectos aprobados por US$131.000 millones en el RIGI",
+    "Milei highlights 32 approved RIGI projects worth US$131 billion"
+   ],
+   "summary": [
+    "阿根廷大型投資獎勵制度（RIGI）共收到 52 項、約 2,315 億美元申請，集中於能源、礦業等領域；鎖定 AI 資料中心、半導體與鋰電池的「超級 RIGI」將於 12 月特別會期審議，可留意設備與供應鏈商機。",
+    "El régimen recibió 52 proyectos por US$231.540 millones, centrados en energía y minería; el «Súper RIGI», orientado a centros de datos, semiconductores y baterías de litio, se debatirá en sesiones extraordinarias de diciembre.",
+    "The incentive regime has received 52 projects worth about US$231.5 billion, mainly energy and mining; a 'Super RIGI' targeting AI data centres, semiconductors and lithium batteries goes to Congress in December's extraordinary sessions."
+   ],
+   "source": "Ámbito",
+   "url": "https://www.ambito.com/energia/javier-milei-destaco-32-proyectos-aprobados-us131000-millones-el-rigi-y-anticipo-el-debate-del-super-rigi-n6351957"
+  },
+  {
+   "country": "AR",
+   "date": "",
+   "title": [
+    "阿根廷政府將美阿貿易協議送交參議院，目標年底前通過",
+    "El Gobierno envía al Senado el acuerdo comercial con EE. UU. y busca aprobarlo en diciembre",
+    "Government sends US trade deal to the Senate, eyes approval in December"
+   ],
+   "summary": [
+    "政府希望在 12 月 31 日前的國會特別會期內完成審議。",
+    "El Ejecutivo busca la aprobación durante las sesiones extraordinarias, que se extienden hasta el 31 de diciembre.",
+    "The government hopes to win approval in extraordinary sessions running until December 31."
+   ],
+   "source": "Buenos Aires Times",
+   "url": "https://batimes.com.ar/news/economy/argentinas-government-sends-us-trade-deal-to-senate-eyes-december-approval.phtml"
+  },
+  {
+   "country": "AR",
+   "date": "",
+   "title": [
+    "阿根廷 9 月經濟產出年減 1.2%，10 月通膨年增 33.1%",
+    "La actividad cae 1,2% interanual en septiembre; la inflación llega a 33,1% en octubre",
+    "Output down 1.2% a year earlier in September; inflation 33.1% in October"
+   ],
+   "summary": [
+    "消費疲弱拖累經濟活動，阿根廷同時立法禁止央行印鈔支應政府支出。",
+    "El consumo débil frena la actividad; una nueva ley prohíbe al Banco Central financiar al Tesoro emitiendo dinero.",
+    "Weak consumption weighs on activity; a new law bars the central bank from printing money to fund spending."
+   ],
+   "source": "The Rio Times",
+   "url": "https://www.riotimesonline.com/argentina-output-dips-prices-rise-33-percent/"
+  }
+ ]
 }
