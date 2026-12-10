@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "items": [
   {
    "country": "MX",
@@ -16,6 +16,22 @@
    ],
    "source": "Reuters / Investing.com",
    "url": "https://www.investing.com/news/economy-news/usmexico-meeting-at-g20-hinges-on-trade-deal-sheinbaum-says-5076925"
+  },
+  {
+   "country": "MX",
+   "date": "2026-12-09",
+   "title": [
+    "墨西哥 11 月通膨升至 3.88%，連續四個月上揚",
+    "La inflación en México sube a 3,88% en noviembre y suma cuatro meses al alza",
+    "Mexico's inflation rises to 3.88% in November, a fourth straight increase"
+   ],
+   "summary": [
+    "INEGI 數據顯示年通膨為六個月來最高，主因電費補貼結束與蔬果漲價；核心通膨 3.65%。物價回升可能限制央行再降息的空間，影響披索走勢與進口成本。",
+    "Según el INEGI es el nivel más alto en seis meses, por el fin del subsidio eléctrico y el alza de frutas y verduras; la subyacente fue de 3,65%.",
+    "INEGI data show the highest rate in six months, driven by the end of an electricity subsidy and fresh produce; core inflation was 3.65%."
+   ],
+   "source": "Infobae / EFE",
+   "url": "https://www.infobae.com/america/agencias/2026/12/09/la-inflacion-en-mexico-repunta-al-388-en-noviembre-y-suma-cuatro-meses-al-alza/"
   },
   {
    "country": "MX",
@@ -50,20 +66,20 @@
    "url": "https://www.fxstreet.com/news/mexican-peso-rallies-on-trade-deal-hopes-upgraded-gdp-forecasts-202612022227"
   },
   {
-   "country": "MX",
-   "date": "2026-12-02",
+   "country": "AR",
+   "date": "",
    "title": [
-    "墨西哥要求美方降低汽車與鋼鋁關稅，並豁免未來關稅",
-    "México pide a EE. UU. bajar aranceles a autos y metales y exentarlo de futuros gravámenes",
-    "Mexico asks the US to cut auto and metals tariffs and exempt it from future duties"
+    "阿根廷披索跌至歷史新低，米雷伊確認角逐 2027 連任",
+    "El peso argentino toca un mínimo histórico; Milei confirma que buscará la reelección en 2027",
+    "Argentina's peso hits a record low as Milei confirms 2027 reelection bid"
    ],
    "summary": [
-    "墨西哥駐美大使表示，若美方調降 232 條款關稅並給予 301 條款豁免，最快 12 月中可達成協議。",
-    "El embajador en Washington dijo que un acuerdo podría llegar a mediados de diciembre si se reducen los aranceles de la Sección 232 y se exime a México de la 301.",
-    "The ambassador in Washington said a deal could come by mid-December if Section 232 tariffs fall and Mexico is exempted from Section 301."
+    "官方匯率約 1 美元兌 1,620 披索，一個月內貶值約 5%，選前美元需求升溫。披索走弱會推高當地進口成本，可能壓抑對進口商品的需求。",
+    "El tipo de cambio oficial ronda los 1.620 pesos por dólar, con una caída de cerca de 5% en un mes por la mayor demanda de dólares antes de las elecciones.",
+    "The official rate is around 1,620 pesos per dollar, down about 5% in a month as demand for dollars rises ahead of the election."
    ],
-   "source": "Reuters / MarketScreener",
-   "url": "https://www.marketscreener.com/news/mexico-wants-lower-us-autos-metals-tariffs-exemptions-from-future-duties-envoy-says-ce7851dcd18ff726"
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/currencies/articles/argentinas-peso-hits-record-low-101128729.html"
   },
   {
    "country": "AR",
@@ -128,22 +144,6 @@
    ],
    "source": "Buenos Aires Times",
    "url": "https://batimes.com.ar/news/economy/argentinas-government-sends-us-trade-deal-to-senate-eyes-december-approval.phtml"
-  },
-  {
-   "country": "AR",
-   "date": "",
-   "title": [
-    "阿根廷 9 月經濟產出年減 1.2%，10 月通膨年增 33.1%",
-    "La actividad cae 1,2% interanual en septiembre; la inflación llega a 33,1% en octubre",
-    "Output down 1.2% a year earlier in September; inflation 33.1% in October"
-   ],
-   "summary": [
-    "消費疲弱拖累經濟活動，阿根廷同時立法禁止央行印鈔支應政府支出。",
-    "El consumo débil frena la actividad; una nueva ley prohíbe al Banco Central financiar al Tesoro emitiendo dinero.",
-    "Weak consumption weighs on activity; a new law bars the central bank from printing money to fund spending."
-   ],
-   "source": "The Rio Times",
-   "url": "https://www.riotimesonline.com/argentina-output-dips-prices-rise-33-percent/"
   }
  ]
 }
