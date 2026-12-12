@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "items": [
   {
    "country": "MX",
@@ -69,6 +69,38 @@
    "country": "AR",
    "date": "",
    "title": [
+    "阿根廷出口創紀錄：1–10 月成長 22.1%，達 873 億美元",
+    "Récord exportador: las ventas externas crecen 22,1% entre enero y octubre, a US$87.328 millones",
+    "Record exports: Argentina's shipments up 22.1% in January–October to US$87.3 billion"
+   ],
+   "summary": [
+    "能源、鋰礦與農產品是主要動力，巴塔哥尼亞與西北地區比重上升。出口外匯增加可支撐進口能力，礦業與能源相關設備是台灣廠商可留意的需求。",
+    "Energía, litio y agro empujan el nuevo ciclo, con la Patagonia y el NOA ganando peso.",
+    "Energy, lithium and farm goods drive the new cycle, with Patagonia and the northwest gaining weight."
+   ],
+   "source": "El Economista",
+   "url": "https://eleconomista.com.ar/economia/el-nuevo-mapa-exportador-record-comercial-desafio-construir-capacidades-n100364"
+  },
+  {
+   "country": "AR",
+   "date": "",
+   "title": [
+    "南方共同市場峰會氣氛緊張，巴西將自行與加拿大、墨西哥談判",
+    "Tras una tensa cumbre del Mercosur, Brasil negociará solo con Canadá y México",
+    "After a tense Mercosur summit, Brazil will negotiate alone with Canada and Mexico"
+   ],
+   "summary": [
+    "巴西總統魯拉表示將單獨與加拿大、墨西哥洽談貿易，阿根廷的牛肉、小麥與汽車出口可能受影響。阿根廷則轉向與阿聯、越南等國洽簽雙邊協議。",
+    "Lula anticipó que Brasil irá por su cuenta con Canadá y México, lo que pone en riesgo ventas argentinas de carne, trigo y autos; Argentina busca acuerdos bilaterales con Emiratos y Vietnam.",
+    "Lula said Brazil will go it alone with Canada and Mexico, putting Argentine beef, wheat and car sales at risk; Argentina is pursuing bilateral deals with the UAE and Vietnam."
+   ],
+   "source": "Perfil",
+   "url": "https://perfil.com/economia/si-brasil-negocia-solo-que-puede-perder-la-argentina-en-carne-trigo-y-automoviles-aVegS3d2ifHI"
+  },
+  {
+   "country": "AR",
+   "date": "",
+   "title": [
     "布宜諾斯艾利斯市 11 月物價上漲 1.6%，低於 10 月",
     "Los precios en la Ciudad de Buenos Aires suben 1,6% en noviembre, por debajo de octubre",
     "Buenos Aires city prices rise 1.6% in November, slower than October"
@@ -99,22 +131,6 @@
   },
   {
    "country": "AR",
-   "date": "2026-12-04",
-   "title": [
-    "阿根廷央行調查：12 月至明年 5 月預估貿易順差 150 億美元",
-    "Encuesta del BCRA: superávit comercial de US$15.000 millones entre diciembre y mayo",
-    "Central bank survey: US$15 billion trade surplus expected from December to May"
-   ],
-   "summary": [
-    "同一調查預估 2026 全年貿易順差約 300 億美元、出口約 1,050 億美元。以上為預測，非實際數字。",
-    "La misma encuesta prevé para 2026 un superávit de unos US$30.000 millones y exportaciones por US$105.000 millones. Son proyecciones.",
-    "The same survey sees a 2026 surplus of about US$30 billion on exports of US$105 billion. These are forecasts."
-   ],
-   "source": "The Rio Times",
-   "url": "https://www.riotimesonline.com/argentina-trade-surplus-forecast-may-2027/"
-  },
-  {
-   "country": "AR",
    "date": "2026-12-02",
    "title": [
     "米雷伊：RIGI 已核准 32 項投資案、金額 1,310 億美元",
@@ -128,22 +144,6 @@
    ],
    "source": "Ámbito",
    "url": "https://www.ambito.com/energia/javier-milei-destaco-32-proyectos-aprobados-us131000-millones-el-rigi-y-anticipo-el-debate-del-super-rigi-n6351957"
-  },
-  {
-   "country": "AR",
-   "date": "2026-12-03",
-   "title": [
-    "阿根廷修改農產品出口登記制度，簡化外貿手續",
-    "Argentina modifica el régimen de exportaciones agrícolas para agilizar el comercio exterior",
-    "Argentina revamps farm-export registration to speed up trade"
-   ],
-   "summary": [
-    "12 月 3 日公布的第 2101/2026 號決議更新農產品出口銷售登記規定，目的在減輕外貿業者的行政負擔。",
-    "La Resolución 2101/2026, publicada el 3 de diciembre, actualiza el registro de ventas al exterior de productos agrícolas para reducir cargas administrativas.",
-    "Resolution 2101/2026, published on December 3, updates the registry of farm-product export sales to cut paperwork for traders."
-   ],
-   "source": "Infobae",
-   "url": "https://www.infobae.com/movant/2026/12/03/argentina-modifica-el-regimen-de-exportaciones-agricolas-para-agilizar-el-comercio-exterior/"
   }
  ]
 }
