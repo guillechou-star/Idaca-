@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "items": [
   {
    "country": "MX",
-   "date": "2026-12-09",
+   "date": "2026-12-13",
    "title": [
-    "雪恩鮑姆：G20 與川普會面取決於美墨過渡關稅協議",
-    "Sheinbaum: la reunión con Trump en el G20 depende de un acuerdo arancelario",
-    "Sheinbaum: G20 meeting with Trump hinges on interim tariff deal"
+    "雪恩鮑姆赴邁阿密 G20 爭取降低美國關稅，美方官員稱峰會上不會宣布協議",
+    "Sheinbaum viaja al G20 en Miami para buscar menos aranceles; EE. UU. no prevé anunciar un acuerdo allí",
+    "Sheinbaum heads to Miami G20 seeking lower US tariffs; US official expects no deal there"
    ],
    "summary": [
-    "墨西哥總統表示雙方已很接近但仍有分歧；墨西哥汽車業協會要求美方把墨製汽車關稅從 25% 降至 15%。此協議與 USMCA 檢討分開進行，尚未確認達成。",
-    "La presidenta dijo que ambas partes están cerca pero aún con diferencias; la industria automotriz pide bajar el arancel a los autos mexicanos de 25% a 15%. El acuerdo es aparte de la revisión del T-MEC y no está confirmado.",
-    "The president said both sides are close but still disagree; Mexico's auto industry wants the US tariff on Mexican-built cars cut from 25% to 15%. The deal is separate from the USMCA review and not yet confirmed."
+    "墨西哥仍爭取調降汽車、鋼、鋁關稅，但美方官員向路透表示預計不會在邁阿密宣布美墨協議，談判仍持續。台灣在墨布局汽車零件、金屬加工的廠商，關稅減免時程可能延後。",
+    "México sigue buscando rebajas en autos, acero y aluminio, pero un funcionario estadounidense dijo a Reuters que no se espera anunciar un acuerdo en Miami; las conversaciones siguen abiertas.",
+    "Mexico still seeks cuts on cars, steel and aluminium, but a US official told Reuters no deal is expected to be announced in Miami; talks remain open."
    ],
-   "source": "Reuters / Investing.com",
-   "url": "https://www.investing.com/news/economy-news/usmexico-meeting-at-g20-hinges-on-trade-deal-sheinbaum-says-5076925"
+   "source": "MundoNOW / Reuters",
+   "url": "https://www.mundonow.com/en/sheinbaum-miami-g20-seeks-lower-trump-tariffs/"
   },
   {
    "country": "MX",
@@ -64,6 +64,22 @@
    ],
    "source": "FXStreet",
    "url": "https://www.fxstreet.com/news/mexican-peso-rallies-on-trade-deal-hopes-upgraded-gdp-forecasts-202612022227"
+  },
+  {
+   "country": "AR",
+   "date": "",
+   "title": [
+    "美阿貿易協議通過參議院委員會，12 月 17 日院會表決",
+    "Comisión del Senado aprueba el acuerdo comercial con EE. UU.; la votación en el recinto será el 17 de diciembre",
+    "Senate committee backs US trade deal; full vote set for December 17"
+   ],
+   "summary": [
+    "包含 68 條的美阿貿易與戰略協議於 12 月 10 日獲參議院委員會支持，全院預定 12 月 17 日表決。若通過，美國商品進入阿根廷的條件將改善，台灣出口商需留意與美國產品的競爭。",
+    "La comisión respaldó el 10 de diciembre el proyecto de 68 artículos y el pleno votaría el 17 de diciembre.",
+    "The committee backed the 68-article bill on December 10, and the full Senate is due to vote on December 17."
+   ],
+   "source": "The Rio Times",
+   "url": "https://riotimesonline.com/argentina-senate-us-trade-deal-vote-december-17"
   },
   {
    "country": "AR",
@@ -128,22 +144,6 @@
    ],
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/currencies/articles/argentinas-peso-hits-record-low-101128729.html"
-  },
-  {
-   "country": "AR",
-   "date": "2026-12-02",
-   "title": [
-    "米雷伊：RIGI 已核准 32 項投資案、金額 1,310 億美元",
-    "Milei destacó 32 proyectos aprobados por US$131.000 millones en el RIGI",
-    "Milei highlights 32 approved RIGI projects worth US$131 billion"
-   ],
-   "summary": [
-    "阿根廷大型投資獎勵制度（RIGI）共收到 52 項、約 2,315 億美元申請，集中於能源、礦業等領域；鎖定 AI 資料中心、半導體與鋰電池的「超級 RIGI」將於 12 月特別會期審議，可留意設備與供應鏈商機。",
-    "El régimen recibió 52 proyectos por US$231.540 millones, centrados en energía y minería; el «Súper RIGI», orientado a centros de datos, semiconductores y baterías de litio, se debatirá en sesiones extraordinarias de diciembre.",
-    "The incentive regime has received 52 projects worth about US$231.5 billion, mainly energy and mining; a 'Super RIGI' targeting AI data centres, semiconductors and lithium batteries goes to Congress in December's extraordinary sessions."
-   ],
-   "source": "Ámbito",
-   "url": "https://www.ambito.com/energia/javier-milei-destaco-32-proyectos-aprobados-us131000-millones-el-rigi-y-anticipo-el-debate-del-super-rigi-n6351957"
   }
  ]
 }
