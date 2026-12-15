@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "items": [
   {
    "country": "MX",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "title": [
-    "G20 邁阿密峰會開幕，美墨未達成關稅協議，談判下週續談",
-    "Sin acuerdo arancelario entre México y EE. UU. al abrir el G20 en Miami; las pláticas siguen",
-    "No US–Mexico tariff deal as the G20 opens in Miami; talks continue"
+    "墨西哥未取得美國關稅協議離開 G20；美方 301 調查認定墨西哥製造業做法「不合理」",
+    "México deja el G20 sin acuerdo arancelario; la investigación 301 de EE. UU. califica sus prácticas de «irrazonables»",
+    "Mexico leaves G20 without a US tariff deal; US Section 301 probe calls its practices 'unreasonable'"
    ],
    "summary": [
-    "雪恩鮑姆表示不會在 G20 達成降稅協議，汽車與鋼鋁（目前 50%）關稅仍在談判中。在墨設廠或出口汽車零件、金屬製品的台灣廠商，短期內關稅成本恐維持不變。",
-    "Sheinbaum descartó un acuerdo en el G20 para reducir aranceles; la negociación sobre autos y acero y aluminio (hoy al 50%) continúa.",
-    "Sheinbaum ruled out a tariff-cut deal at the G20; talks on autos and on steel and aluminium (now at 50%) continue."
+    "美國貿易代表署認定墨西哥製造業做法具限制性，可能為後續貿易措施鋪路，墨方表示不同意；汽車 25%、鋼鋁 50% 關稅仍在談，墨方官員稱減稅協議可能還要數週到數月。在墨生產並輸美的台灣廠商應預留關稅不確定性。",
+    "La USTR consideró «irrazonables» y restrictivas las prácticas manufactureras de México, lo que podría abrir paso a medidas; Economía discrepa. Los aranceles de 25% a autos y 50% a acero y aluminio siguen en negociación.",
+    "USTR found Mexico's manufacturing practices 'unreasonable' and restrictive, possibly paving the way for measures; Mexico disagrees. The 25% auto and 50% steel and aluminium tariffs remain under negotiation."
    ],
-   "source": "TAG24",
-   "url": "https://www.tag24.com/en/topic/world/mexico/sheinbaum-makes-big-call-on-pursuing-us-mexico-trade-deal-at-trumps-g20-summit-3557531"
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/news/mexico-leaves-g20-without-us-164908225.html"
   },
   {
    "country": "MX",
@@ -67,6 +67,22 @@
   },
   {
    "country": "AR",
+   "date": "2026-12-15",
+   "title": [
+    "阿根廷 11 月通膨 1.5%，為 2026 年最低",
+    "La inflación de noviembre fue de 1,5%, la más baja de 2026",
+    "Argentina's November inflation was 1.5%, the lowest of 2026"
+   ],
+   "summary": [
+    "INDEC 公布 11 月物價上漲 1.5%，低於 10 月的 2.2% 與市場預期，年增 31.9%、核心通膨 1.4%。通膨放緩有助穩定當地購買力與進口需求。",
+    "El INDEC informó una suba de 1,5%, por debajo del 2,2% de octubre y de lo esperado; la interanual fue de 31,9% y la núcleo, de 1,4%.",
+    "INDEC reported a 1.5% rise, below October's 2.2% and forecasts; the annual rate was 31.9% and core inflation 1.4%."
+   ],
+   "source": "El Doce",
+   "url": "https://eldoce.tv/politica/2026/12/15/la-inflacion-fue-del-15-en-noviembre-y-alcanzo-el-nivel-mas-bajo-de-2026/"
+  },
+  {
+   "country": "AR",
    "date": "",
    "title": [
     "美阿貿易協議通過參議院委員會，12 月 17 日院會表決",
@@ -112,22 +128,6 @@
    ],
    "source": "Perfil",
    "url": "https://perfil.com/economia/si-brasil-negocia-solo-que-puede-perder-la-argentina-en-carne-trigo-y-automoviles-aVegS3d2ifHI"
-  },
-  {
-   "country": "AR",
-   "date": "",
-   "title": [
-    "布宜諾斯艾利斯市 11 月物價上漲 1.6%，低於 10 月",
-    "Los precios en la Ciudad de Buenos Aires suben 1,6% en noviembre, por debajo de octubre",
-    "Buenos Aires city prices rise 1.6% in November, slower than October"
-   ],
-   "summary": [
-    "首都 11 月通膨 1.6%，低於 10 月的 1.9%；全國 11 月數據將於 12 月 15 日由 INDEC 公布，央行調查預估約 1.8%（預測）。通膨放緩有助當地購買力，但物價仍高，報價宜保留調整空間。",
-    "La inflación porteña fue de 1,6% frente a 1,9% en octubre; el INDEC publicará el dato nacional el 15 de diciembre y el REM prevé 1,8% (proyección).",
-    "City inflation was 1.6% versus 1.9% in October; INDEC publishes the national figure on December 15, with the central bank survey forecasting 1.8%."
-   ],
-   "source": "The Rio Times",
-   "url": "https://www.riotimesonline.com/argentina-november-2026-inflation-buenos-aires-1-6/"
   },
   {
    "country": "AR",
