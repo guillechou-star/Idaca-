@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "items": [
+  {
+   "country": "MX",
+   "date": "2026-12-16",
+   "title": [
+    "墨西哥與巴西、加拿大加強合作，仍將持續爭取美墨過渡協議",
+    "México seguirá buscando un acuerdo con EE. UU. tras estrechar lazos con Brasil y Canadá",
+    "Mexico will keep pushing for a US deal after boosting ties with Brazil and Canada"
+   ],
+   "summary": [
+    "雪恩鮑姆表示與巴西、加拿大的新協議不會取代對美貿易關係，仍有信心在 USMCA 檢討期間達成過渡協議；墨方要求美方調降鋼鋁 50%、汽車 25% 及非 USMCA 商品 10% 的關稅。墨西哥對 1,400 多項亞洲商品加徵 5%–50% 關稅仍在實施，台灣出口商應確認產品是否適用。",
+    "Sheinbaum dijo que el nuevo acuerdo con Brasil y Canadá no sustituye la relación con EE. UU. y confía en un acuerdo interino durante la revisión del T-MEC; México pide bajar los aranceles de 50% al acero y aluminio, 25% a autos y 10% a bienes fuera del T-MEC.",
+    "Sheinbaum said the new pact with Brazil and Canada will not replace US trade and she expects an interim deal during the USMCA review; Mexico wants cuts to the 50% steel and aluminium, 25% auto and 10% non-USMCA tariffs."
+   ],
+   "source": "AP / News4JAX",
+   "url": "https://www.news4jax.com/business/2026/12/16/mexico-will-continue-pushing-for-trade-deal-with-us-after-boosting-ties-with-brazil-and-canada/"
+  },
   {
    "country": "MX",
    "date": "2026-12-15",
@@ -35,22 +51,6 @@
   },
   {
    "country": "MX",
-   "date": "2026-12-04",
-   "title": [
-    "雪恩鮑姆：美墨關稅協議不會取代 USMCA",
-    "Sheinbaum: el acuerdo arancelario con EE. UU. no sustituye al T-MEC",
-    "Sheinbaum: tariff deal with the US will not replace the USMCA"
-   ],
-   "summary": [
-    "墨西哥總統表示，與美國的雙邊關稅協議是另一項安排，美墨加協定（USMCA）的檢討仍在進行。",
-    "La presidenta afirmó que el acuerdo bilateral es independiente y que la revisión del T-MEC continúa.",
-    "The president said the bilateral deal is separate and the USMCA review is still under way."
-   ],
-   "source": "The Rio Times",
-   "url": "https://www.riotimesonline.com/sheinbaum-usmca-review-continues-bilateral-tariff-deal-separate-2026/"
-  },
-  {
-   "country": "MX",
    "date": "2026-12-02",
    "title": [
     "墨西哥央行上調 2026 年經濟成長預測至 1.9%",
@@ -67,6 +67,22 @@
   },
   {
    "country": "AR",
+   "date": "",
+   "title": [
+    "阿根廷政府票數不足，延後參議院表決美阿貿易協議",
+    "El Gobierno posterga en el Senado el acuerdo comercial con EE. UU. por falta de votos",
+    "Government postpones Senate vote on US trade deal for lack of votes"
+   ],
+   "summary": [
+    "原定 12 月 17 日的院會表決不會處理美阿互惠貿易協議（ARTI），將退回委員會，報導指政府可能延至明年 2 月。協議中美方對 1,675 個稅號給予優惠、阿方取消 221 個稅號關稅，生效時程延後。",
+    "El ARTI vuelve a comisión y no se votará en la sesión del 17 de diciembre; según la prensa, la Casa Rosada apunta a febrero.",
+    "The ARTI goes back to committee and will not be voted on December 17; reports say the government is now looking at February."
+   ],
+   "source": "El Cronista",
+   "url": "https://www.cronista.com/economia-politica/el-gobierno-se-resigna-a-postergar-los-acuerdos-comerciales-con-eeuu-y-la-ue-los-motivos"
+  },
+  {
+   "country": "AR",
    "date": "2026-12-15",
    "title": [
     "阿根廷 11 月通膨 1.5%，為 2026 年最低",
@@ -80,22 +96,6 @@
    ],
    "source": "El Doce",
    "url": "https://eldoce.tv/politica/2026/12/15/la-inflacion-fue-del-15-en-noviembre-y-alcanzo-el-nivel-mas-bajo-de-2026/"
-  },
-  {
-   "country": "AR",
-   "date": "",
-   "title": [
-    "美阿貿易協議通過參議院委員會，12 月 17 日院會表決",
-    "Comisión del Senado aprueba el acuerdo comercial con EE. UU.; la votación en el recinto será el 17 de diciembre",
-    "Senate committee backs US trade deal; full vote set for December 17"
-   ],
-   "summary": [
-    "包含 68 條的美阿貿易與戰略協議於 12 月 10 日獲參議院委員會支持，全院預定 12 月 17 日表決。若通過，美國商品進入阿根廷的條件將改善，台灣出口商需留意與美國產品的競爭。",
-    "La comisión respaldó el 10 de diciembre el proyecto de 68 artículos y el pleno votaría el 17 de diciembre.",
-    "The committee backed the 68-article bill on December 10, and the full Senate is due to vote on December 17."
-   ],
-   "source": "The Rio Times",
-   "url": "https://riotimesonline.com/argentina-senate-us-trade-deal-vote-december-17"
   },
   {
    "country": "AR",
