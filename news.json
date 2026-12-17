@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "items": [
+  {
+   "country": "MX",
+   "date": "2026-12-17",
+   "title": [
+    "艾布拉德重返華府談降稅；美方擬對墨西哥使用亞洲原料「過剩產能」提出關稅方案",
+    "Ebrard vuelve a Washington a negociar aranceles; EE. UU. prepara una propuesta arancelaria contra México por sobreproducción con insumos asiáticos",
+    "Ebrard returns to Washington on tariffs; US readies tariff proposal against Mexico over overproduction with Asian inputs"
+   ],
+   "summary": [
+    "墨西哥經濟部長要求降低 232、301 條款關稅，並質疑鋼材 50% 關稅；美國貿易代表葛里爾表示將針對墨西哥使用中國及其他亞洲原料的過剩產能提出關稅方案。使用台灣或亞洲零組件在墨生產、再輸往美國的廠商需特別留意原產地與零件來源。",
+    "Ebrard busca reducir los aranceles de las secciones 232 y 301 y cuestionó el 50% al acero; Jamieson Greer anunció una propuesta de arancel contra México por sobreproducción con insumos de China y otros países asiáticos.",
+    "Ebrard seeks cuts to Section 232 and 301 tariffs and questioned the 50% steel duty; USTR Jamieson Greer said Washington will propose a tariff on Mexico over overproduction using inputs from China and other Asian countries."
+   ],
+   "source": "El Financiero",
+   "url": "https://www.elfinanciero.com.mx/economia/2026/12/17/mexico-y-eu-mantienen-negociaciones-por-aranceles-ebrard-busca-reducir-excepciones-del-t-mec/"
+  },
   {
    "country": "MX",
    "date": "2026-12-16",
@@ -16,22 +32,6 @@
    ],
    "source": "AP / News4JAX",
    "url": "https://www.news4jax.com/business/2026/12/16/mexico-will-continue-pushing-for-trade-deal-with-us-after-boosting-ties-with-brazil-and-canada/"
-  },
-  {
-   "country": "MX",
-   "date": "2026-12-15",
-   "title": [
-    "墨西哥未取得美國關稅協議離開 G20；美方 301 調查認定墨西哥製造業做法「不合理」",
-    "México deja el G20 sin acuerdo arancelario; la investigación 301 de EE. UU. califica sus prácticas de «irrazonables»",
-    "Mexico leaves G20 without a US tariff deal; US Section 301 probe calls its practices 'unreasonable'"
-   ],
-   "summary": [
-    "美國貿易代表署認定墨西哥製造業做法具限制性，可能為後續貿易措施鋪路，墨方表示不同意；汽車 25%、鋼鋁 50% 關稅仍在談，墨方官員稱減稅協議可能還要數週到數月。在墨生產並輸美的台灣廠商應預留關稅不確定性。",
-    "La USTR consideró «irrazonables» y restrictivas las prácticas manufactureras de México, lo que podría abrir paso a medidas; Economía discrepa. Los aranceles de 25% a autos y 50% a acero y aluminio siguen en negociación.",
-    "USTR found Mexico's manufacturing practices 'unreasonable' and restrictive, possibly paving the way for measures; Mexico disagrees. The 25% auto and 50% steel and aluminium tariffs remain under negotiation."
-   ],
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/news/mexico-leaves-g20-without-us-164908225.html"
   },
   {
    "country": "MX",
