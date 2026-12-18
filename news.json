@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "items": [
   {
    "country": "MX",
@@ -16,6 +16,22 @@
    ],
    "source": "El Financiero",
    "url": "https://www.elfinanciero.com.mx/economia/2026/12/17/mexico-y-eu-mantienen-negociaciones-por-aranceles-ebrard-busca-reducir-excepciones-del-t-mec/"
+  },
+  {
+   "country": "MX",
+   "date": "2026-12-18",
+   "title": [
+    "墨西哥央行維持利率 6.25%，披索約 19.96 兌 1 美元",
+    "Banxico mantiene su tasa en 6,25%; el peso ronda los 19,96 por dólar",
+    "Banxico holds its rate at 6.25%; peso near 19.96 per dollar"
+   ],
+   "summary": [
+    "央行於 12 月 17 日宣布維持基準利率不變，披索小幅走強；民間預估年底匯率中位數上調至 19.40（預測）。披索偏弱讓以美元報價的台灣商品在當地相對變貴，報價時宜考慮匯率。",
+    "Banxico anunció el 17 de diciembre que mantiene la tasa de referencia y el peso ganó ligeramente; la encuesta de analistas subió a 19,40 su previsión de cierre de año (proyección).",
+    "Banxico said on December 17 it is holding its benchmark rate, and the peso firmed slightly; the analysts' survey raised its year-end forecast to 19.40 (a projection)."
+   ],
+   "source": "El Imparcial",
+   "url": "https://elimparcial.com/dinero/2026/12/18/peso-mexicano-se-impulsa-ante-el-dolar-y-asi-cotiza-el-tipo-de-cambio-este-viernes-18-de-diciembre"
   },
   {
    "country": "MX",
@@ -50,20 +66,20 @@
    "url": "https://www.infobae.com/america/agencias/2026/12/09/la-inflacion-en-mexico-repunta-al-388-en-noviembre-y-suma-cuatro-meses-al-alza/"
   },
   {
-   "country": "MX",
-   "date": "2026-12-02",
+   "country": "AR",
+   "date": "2026-12-18",
    "title": [
-    "墨西哥央行上調 2026 年經濟成長預測至 1.9%",
-    "Banxico eleva a 1,9% su pronóstico de crecimiento para 2026",
-    "Banxico raises its 2026 growth forecast to 1.9%"
+    "阿根廷 11 月貿易順差 32.59 億美元，出口再創紀錄",
+    "Tras un nuevo récord exportador, noviembre cerró con un superávit comercial de US$3.259 millones",
+    "After another export record, Argentina's November trade surplus hit US$3.26 billion"
    ],
    "summary": [
-    "央行將今年成長預測由 1.5% 上調至 1.9%（預測值），但警告 USMCA 不確定性將使投資持續疲弱；美墨貿易協議的期待帶動披索回穩。",
-    "El banco central subió su previsión de 1,5% a 1,9% (proyección), aunque advirtió que la incertidumbre del T-MEC mantendrá débil la inversión; el peso se apoyó en la expectativa de un acuerdo con EE. UU.",
-    "The central bank lifted its forecast from 1.5% to 1.9% (a projection) but warned USMCA uncertainty will keep investment weak; hopes for a US trade deal supported the peso."
+    "INDEC 數據顯示 11 月出口 92 億美元、年增 13.1%，進口 59 億美元、年增 6.2%；1–11 月累計順差 278.8 億美元。進口恢復成長，顯示當地採購需求回溫。",
+    "Las exportaciones sumaron US$9.202 millones (+13,1%) y las importaciones US$5.943 millones (+6,2%); el superávit acumulado de enero a noviembre llegó a US$27.876 millones.",
+    "Exports were US$9.2 billion (+13.1%) and imports US$5.9 billion (+6.2%); the January–November surplus reached US$27.9 billion."
    ],
-   "source": "FXStreet",
-   "url": "https://www.fxstreet.com/news/mexican-peso-rallies-on-trade-deal-hopes-upgraded-gdp-forecasts-202612022227"
+   "source": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/18/tras-un-nuevo-record-exportador-noviembre-cerro-con-un-superavit-comercial-de-3259-millones-de-dolares/"
   },
   {
    "country": "AR",
@@ -96,22 +112,6 @@
    ],
    "source": "El Doce",
    "url": "https://eldoce.tv/politica/2026/12/15/la-inflacion-fue-del-15-en-noviembre-y-alcanzo-el-nivel-mas-bajo-de-2026/"
-  },
-  {
-   "country": "AR",
-   "date": "",
-   "title": [
-    "阿根廷出口創紀錄：1–10 月成長 22.1%，達 873 億美元",
-    "Récord exportador: las ventas externas crecen 22,1% entre enero y octubre, a US$87.328 millones",
-    "Record exports: Argentina's shipments up 22.1% in January–October to US$87.3 billion"
-   ],
-   "summary": [
-    "能源、鋰礦與農產品是主要動力，巴塔哥尼亞與西北地區比重上升。出口外匯增加可支撐進口能力，礦業與能源相關設備是台灣廠商可留意的需求。",
-    "Energía, litio y agro empujan el nuevo ciclo, con la Patagonia y el NOA ganando peso.",
-    "Energy, lithium and farm goods drive the new cycle, with Patagonia and the northwest gaining weight."
-   ],
-   "source": "El Economista",
-   "url": "https://eleconomista.com.ar/economia/el-nuevo-mapa-exportador-record-comercial-desafio-construir-capacidades-n100364"
   },
   {
    "country": "AR",
