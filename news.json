@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "items": [
   {
    "country": "MX",
@@ -83,6 +83,22 @@
   },
   {
    "country": "AR",
+   "date": "2026-12-18",
+   "title": [
+    "阿根廷國家風險指數一週大跌逾 160 點，跌破 800 點",
+    "El riesgo país perforó los 800 puntos en una semana de buenas noticias para el Gobierno",
+    "Argentina's country risk falls below 800 points after a week of good news"
+   ],
+   "summary": [
+    "摩根大通國家風險指數五天內下跌逾 160 點至約 805 點，為 11 月初以來最低；官方零售匯率約 1,650 披索兌 1 美元，仍低於匯率區間上限約 24%。融資條件改善有助當地企業進口與投資。",
+    "El indicador de JP Morgan cayó más de 160 unidades en cinco días, a unos 805 puntos; el dólar oficial minorista cerró en $1.650, cerca de 24% por debajo del techo de la banda.",
+    "JP Morgan's index fell more than 160 points in five days to about 805; the official retail dollar was at 1,650 pesos, about 24% below the top of the currency band."
+   ],
+   "source": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/el-riesgo-pais-perfora-los-800-puntos-en-una-semana-de-buenas-noticias-para-el-gobierno-nid18122026/"
+  },
+  {
+   "country": "AR",
    "date": "",
    "title": [
     "阿根廷政府票數不足，延後參議院表決美阿貿易協議",
@@ -128,22 +144,6 @@
    ],
    "source": "Perfil",
    "url": "https://perfil.com/economia/si-brasil-negocia-solo-que-puede-perder-la-argentina-en-carne-trigo-y-automoviles-aVegS3d2ifHI"
-  },
-  {
-   "country": "AR",
-   "date": "",
-   "title": [
-    "阿根廷披索跌至歷史新低，米雷伊確認角逐 2027 連任",
-    "El peso argentino toca un mínimo histórico; Milei confirma que buscará la reelección en 2027",
-    "Argentina's peso hits a record low as Milei confirms 2027 reelection bid"
-   ],
-   "summary": [
-    "官方匯率約 1 美元兌 1,620 披索，一個月內貶值約 5%，選前美元需求升溫。披索走弱會推高當地進口成本，可能壓抑對進口商品的需求。",
-    "El tipo de cambio oficial ronda los 1.620 pesos por dólar, con una caída de cerca de 5% en un mes por la mayor demanda de dólares antes de las elecciones.",
-    "The official rate is around 1,620 pesos per dollar, down about 5% in a month as demand for dollars rises ahead of the election."
-   ],
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/currencies/articles/argentinas-peso-hits-record-low-101128729.html"
   }
  ]
 }
