@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "items": [
+  {
+   "country": "MX",
+   "date": "",
+   "title": [
+    "美方須於 2027 年 3 月 11 日前決定是否對墨西哥加徵 301 懲罰性關稅",
+    "México enfrenta en marzo el plazo para posibles aranceles punitivos de EE. UU.",
+    "Mexico faces a March deadline on possible US punitive tariffs"
+   ],
+   "summary": [
+    "美國貿易代表署有權在 2027 年 3 月 11 日前決定是否依 301 條款對墨西哥產品加稅；墨方官員表示，若豁免維持，受影響的對美出口約 2%，否則約達 22%。在墨生產輸美的台灣廠商應在 3 月前評估供應鏈風險。",
+    "La USTR tiene hasta el 11 de marzo de 2027 para decidir sobre aranceles de la Sección 301; si se respetan las exenciones, solo 2% de las exportaciones a EE. UU. pagaría más, y si no, cerca de 22%.",
+    "USTR has until March 11, 2027 to decide on Section 301 tariffs; if exemptions hold, only 2% of exports to the US would pay more, otherwise about 22%."
+   ],
+   "source": "BNamericas",
+   "url": "https://www.bnamericas.com/en/news/mexico-faces-march-deadline-on-possible-us-punitive-tariffs"
+  },
+  {
+   "country": "MX",
+   "date": "",
+   "title": [
+    "墨西哥 1–10 月對美出口 5,486 億美元，年增 22.6%",
+    "Las exportaciones de México a EE. UU. suben 22,6% pese a los aranceles",
+    "Mexico's exports to the US rise 22.6% despite higher tariffs"
+   ],
+   "summary": [
+    "儘管美國提高關稅，墨西哥 2026 年 1–10 月對美出口仍大幅成長，總出口年增 30.3%，躍升全球第七大出口國。墨西哥製造業持續擴張，帶動零組件與設備的進口需求。",
+    "De enero a octubre las exportaciones a EE. UU. sumaron unos US$548.600 millones; las exportaciones totales crecieron 30,3% y México subió al séptimo lugar mundial.",
+    "January–October exports to the US were about US$548.6 billion; total exports grew 30.3%, lifting Mexico to the world's seventh-largest exporter."
+   ],
+   "source": "Mexico Business News",
+   "url": "https://mexicobusiness.news/trade-and-investment/news/mexico-us-exports-rise-226-despite-higher-us-tariffs"
+  },
   {
    "country": "MX",
    "date": "2026-12-17",
@@ -32,38 +64,6 @@
    ],
    "source": "El Imparcial",
    "url": "https://elimparcial.com/dinero/2026/12/18/peso-mexicano-se-impulsa-ante-el-dolar-y-asi-cotiza-el-tipo-de-cambio-este-viernes-18-de-diciembre"
-  },
-  {
-   "country": "MX",
-   "date": "2026-12-16",
-   "title": [
-    "墨西哥與巴西、加拿大加強合作，仍將持續爭取美墨過渡協議",
-    "México seguirá buscando un acuerdo con EE. UU. tras estrechar lazos con Brasil y Canadá",
-    "Mexico will keep pushing for a US deal after boosting ties with Brazil and Canada"
-   ],
-   "summary": [
-    "雪恩鮑姆表示與巴西、加拿大的新協議不會取代對美貿易關係，仍有信心在 USMCA 檢討期間達成過渡協議；墨方要求美方調降鋼鋁 50%、汽車 25% 及非 USMCA 商品 10% 的關稅。墨西哥對 1,400 多項亞洲商品加徵 5%–50% 關稅仍在實施，台灣出口商應確認產品是否適用。",
-    "Sheinbaum dijo que el nuevo acuerdo con Brasil y Canadá no sustituye la relación con EE. UU. y confía en un acuerdo interino durante la revisión del T-MEC; México pide bajar los aranceles de 50% al acero y aluminio, 25% a autos y 10% a bienes fuera del T-MEC.",
-    "Sheinbaum said the new pact with Brazil and Canada will not replace US trade and she expects an interim deal during the USMCA review; Mexico wants cuts to the 50% steel and aluminium, 25% auto and 10% non-USMCA tariffs."
-   ],
-   "source": "AP / News4JAX",
-   "url": "https://www.news4jax.com/business/2026/12/16/mexico-will-continue-pushing-for-trade-deal-with-us-after-boosting-ties-with-brazil-and-canada/"
-  },
-  {
-   "country": "MX",
-   "date": "2026-12-09",
-   "title": [
-    "墨西哥 11 月通膨升至 3.88%，連續四個月上揚",
-    "La inflación en México sube a 3,88% en noviembre y suma cuatro meses al alza",
-    "Mexico's inflation rises to 3.88% in November, a fourth straight increase"
-   ],
-   "summary": [
-    "INEGI 數據顯示年通膨為六個月來最高，主因電費補貼結束與蔬果漲價；核心通膨 3.65%。物價回升可能限制央行再降息的空間，影響披索走勢與進口成本。",
-    "Según el INEGI es el nivel más alto en seis meses, por el fin del subsidio eléctrico y el alza de frutas y verduras; la subyacente fue de 3,65%.",
-    "INEGI data show the highest rate in six months, driven by the end of an electricity subsidy and fresh produce; core inflation was 3.65%."
-   ],
-   "source": "Infobae / EFE",
-   "url": "https://www.infobae.com/america/agencias/2026/12/09/la-inflacion-en-mexico-repunta-al-388-en-noviembre-y-suma-cuatro-meses-al-alza/"
   },
   {
    "country": "AR",
@@ -99,6 +99,22 @@
   },
   {
    "country": "AR",
+   "date": "2026-12-18",
+   "title": [
+    "阿根廷總工會 12 月 21 日罷工 4 小時，首都出入口與國道恐延誤",
+    "La CGT endurece el paro del 21 de diciembre: demoras en accesos a la Ciudad y rutas nacionales",
+    "CGT's December 21 strike to bring delays at Buenos Aires access points and national highways"
+   ],
+   "summary": [
+    "總工會 21 日上午 10 點至下午 2 點全國罷工，抗議米雷伊經濟政策，運輸業響應程度不一，公務員工會 ATE 另罷工 24 小時。當天在阿根廷的貨運、通關與拜訪行程可能受影響。",
+    "El paro nacional de cuatro horas (10 a 14) tendrá acatamiento dispar en el transporte; ATE hará un paro de 24 horas.",
+    "The four-hour national strike (10:00–14:00) will have uneven support in transport; the ATE public workers' union strikes for 24 hours."
+   ],
+   "source": "La Nación",
+   "url": "https://www.lanacion.com.ar/sociedad/la-cgt-endurece-el-paro-del-21-de-diciembre-habra-demoras-en-accesos-de-la-ciudad-y-rutas-nacionales-nid18122026/"
+  },
+  {
+   "country": "AR",
    "date": "",
    "title": [
     "阿根廷政府票數不足，延後參議院表決美阿貿易協議",
@@ -128,22 +144,6 @@
    ],
    "source": "El Doce",
    "url": "https://eldoce.tv/politica/2026/12/15/la-inflacion-fue-del-15-en-noviembre-y-alcanzo-el-nivel-mas-bajo-de-2026/"
-  },
-  {
-   "country": "AR",
-   "date": "",
-   "title": [
-    "南方共同市場峰會氣氛緊張，巴西將自行與加拿大、墨西哥談判",
-    "Tras una tensa cumbre del Mercosur, Brasil negociará solo con Canadá y México",
-    "After a tense Mercosur summit, Brazil will negotiate alone with Canada and Mexico"
-   ],
-   "summary": [
-    "巴西總統魯拉表示將單獨與加拿大、墨西哥洽談貿易，阿根廷的牛肉、小麥與汽車出口可能受影響。阿根廷則轉向與阿聯、越南等國洽簽雙邊協議。",
-    "Lula anticipó que Brasil irá por su cuenta con Canadá y México, lo que pone en riesgo ventas argentinas de carne, trigo y autos; Argentina busca acuerdos bilaterales con Emiratos y Vietnam.",
-    "Lula said Brazil will go it alone with Canada and Mexico, putting Argentine beef, wheat and car sales at risk; Argentina is pursuing bilateral deals with the UAE and Vietnam."
-   ],
-   "source": "Perfil",
-   "url": "https://perfil.com/economia/si-brasil-negocia-solo-que-puede-perder-la-argentina-en-carne-trigo-y-automoviles-aVegS3d2ifHI"
   }
  ]
 }
