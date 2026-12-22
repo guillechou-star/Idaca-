@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
+  {
+   "country": "MX",
+   "date": "2026-12-22",
+   "title": [
+    "雪恩鮑姆不設美墨協議時程，否認墨西哥有「產能過剩」",
+    "Sheinbaum evita poner fecha al acuerdo con EE. UU. y niega sobrecapacidad de producción",
+    "Sheinbaum sets no date for a US deal and denies Mexican overcapacity"
+   ],
+   "summary": [
+    "雪恩鮑姆表示對協議樂觀，但無法確定是年底或明年 1 月，並否認美方指控的產能過剩，稱「談判並不簡單」。美方可能以產能過剩為由加稅，在墨生產輸美的台灣廠商短期內仍面臨鋼鋁 50%、汽車 25% 關稅。",
+    "Sheinbaum se dijo optimista pero no puede asegurar si el acuerdo llegará en días o en enero; rechazó la acusación de sobrecapacidad y admitió que las pláticas «no han sido sencillas».",
+    "Sheinbaum is optimistic but cannot say whether a deal comes within days or in January; she rejected the overcapacity charge and said talks 'have not been easy'."
+   ],
+   "source": "Infobae",
+   "url": "https://infobae.com/mexico/2026/12/22/sheinbaum-evita-poner-fecha-a-acuerdo-comercial-con-eeuu-niega-sobrecapacidad-de-produccion-en-mexico-platicas-no-han-sido-sencillas"
+  },
   {
    "country": "MX",
    "date": "",
@@ -35,22 +51,6 @@
   },
   {
    "country": "MX",
-   "date": "2026-12-17",
-   "title": [
-    "艾布拉德重返華府談降稅；美方擬對墨西哥使用亞洲原料「過剩產能」提出關稅方案",
-    "Ebrard vuelve a Washington a negociar aranceles; EE. UU. prepara una propuesta arancelaria contra México por sobreproducción con insumos asiáticos",
-    "Ebrard returns to Washington on tariffs; US readies tariff proposal against Mexico over overproduction with Asian inputs"
-   ],
-   "summary": [
-    "墨西哥經濟部長要求降低 232、301 條款關稅，並質疑鋼材 50% 關稅；美國貿易代表葛里爾表示將針對墨西哥使用中國及其他亞洲原料的過剩產能提出關稅方案。使用台灣或亞洲零組件在墨生產、再輸往美國的廠商需特別留意原產地與零件來源。",
-    "Ebrard busca reducir los aranceles de las secciones 232 y 301 y cuestionó el 50% al acero; Jamieson Greer anunció una propuesta de arancel contra México por sobreproducción con insumos de China y otros países asiáticos.",
-    "Ebrard seeks cuts to Section 232 and 301 tariffs and questioned the 50% steel duty; USTR Jamieson Greer said Washington will propose a tariff on Mexico over overproduction using inputs from China and other Asian countries."
-   ],
-   "source": "El Financiero",
-   "url": "https://www.elfinanciero.com.mx/economia/2026/12/17/mexico-y-eu-mantienen-negociaciones-por-aranceles-ebrard-busca-reducir-excepciones-del-t-mec/"
-  },
-  {
-   "country": "MX",
    "date": "2026-12-18",
    "title": [
     "墨西哥央行維持利率 6.25%，披索約 19.96 兌 1 美元",
@@ -64,6 +64,22 @@
    ],
    "source": "El Imparcial",
    "url": "https://elimparcial.com/dinero/2026/12/18/peso-mexicano-se-impulsa-ante-el-dolar-y-asi-cotiza-el-tipo-de-cambio-este-viernes-18-de-diciembre"
+  },
+  {
+   "country": "AR",
+   "date": "2026-12-21",
+   "title": [
+    "阿根廷確認陷入技術性衰退，10 月經濟活動月增 0%、年減 1.8%",
+    "Tras confirmarse la recesión técnica, la actividad económica marcó 0% en octubre",
+    "Argentina confirmed in technical recession; October activity flat, down 1.8% a year earlier"
+   ],
+   "summary": [
+    "INDEC 數據顯示第三季投資下滑 4.1%、已連六季衰退，10 月經濟活動持平；高盛與摩根士丹利預估 2026 年成長 0.8%、2027 年回升至 2.5%（預測）。內需疲弱，消費品出口商宜謹慎，能源礦業設備需求相對較穩。",
+    "El EMAE de octubre quedó en 0% mensual y -1,8% interanual; la inversión cayó 4,1% en el tercer trimestre. Bancos de Wall Street proyectan 0,8% en 2026 y 2,5% en 2027 (proyecciones).",
+    "October activity was flat month on month and down 1.8% year on year; investment fell 4.1% in Q3. Wall Street banks project 0.8% growth in 2026 and 2.5% in 2027 (forecasts)."
+   ],
+   "source": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/21/estancamiento-tras-confirmarse-la-recesion-tecnica-el-indice-de-actividad-economica-marco-0-en-octubre/"
   },
   {
    "country": "AR",
