@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
   {
    "country": "MX",
@@ -131,19 +131,19 @@
   },
   {
    "country": "AR",
-   "date": "",
+   "date": "2026-12-22",
    "title": [
-    "阿根廷政府票數不足，延後參議院表決美阿貿易協議",
-    "El Gobierno posterga en el Senado el acuerdo comercial con EE. UU. por falta de votos",
-    "Government postpones Senate vote on US trade deal for lack of votes"
+    "美阿貿易協議（ARTI）參議院會議因不足法定人數流會，審議延後",
+    "El acuerdo comercial con EE. UU. (ARTI) queda postergado: la sesión del Senado no tuvo quórum",
+    "US–Argentina trade deal (ARTI) delayed as Senate session fails for lack of quorum"
    ],
    "summary": [
-    "原定 12 月 17 日的院會表決不會處理美阿互惠貿易協議（ARTI），將退回委員會，報導指政府可能延至明年 2 月。協議中美方對 1,675 個稅號給予優惠、阿方取消 221 個稅號關稅，生效時程延後。",
-    "El ARTI vuelve a comisión y no se votará en la sesión del 17 de diciembre; según la prensa, la Casa Rosada apunta a febrero.",
-    "The ARTI goes back to committee and will not be voted on December 17; reports say the government is now looking at February."
+    "參議院已將 ARTI 從大型法案中拆出，但 12 月 22 日會議因不足法定人數未能舉行；協議中阿根廷將取消 221 項美國產品進口關稅。協議生效前，美國商品在阿根廷的關稅優勢暫不會出現。",
+    "El Senado separó el ARTI de un proyecto más amplio, pero la sesión del martes no se realizó por falta de quórum; el acuerdo prevé eliminar aranceles a 221 productos de EE. UU.",
+    "The Senate split ARTI from a broader bill, but Tuesday's session did not happen for lack of quorum; the deal would remove tariffs on 221 US products."
    ],
-   "source": "El Cronista",
-   "url": "https://www.cronista.com/economia-politica/el-gobierno-se-resigna-a-postergar-los-acuerdos-comerciales-con-eeuu-y-la-ue-los-motivos"
+   "source": "Infobae",
+   "url": "https://infobae.com/economia/2026/12/22/que-es-el-arti-los-puntos-clave-del-acuerdo-comercial-entre-argentina-y-los-eeuu-que-trata-hoy-el-senado"
   },
   {
    "country": "AR",
