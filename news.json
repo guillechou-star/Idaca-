@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "items": [
   {
    "country": "MX",
@@ -35,19 +35,19 @@
   },
   {
    "country": "MX",
-   "date": "",
+   "date": "2026-12-24",
    "title": [
-    "墨西哥 1–10 月對美出口 5,486 億美元，年增 22.6%",
-    "Las exportaciones de México a EE. UU. suben 22,6% pese a los aranceles",
-    "Mexico's exports to the US rise 22.6% despite higher tariffs"
+    "墨西哥 11 月出口大增 44%，全年可望創紀錄",
+    "Las exportaciones de México repuntan 44% y perfilan récord para este año",
+    "Mexico's exports jump 44% in November, on track for a record year"
    ],
    "summary": [
-    "儘管美國提高關稅，墨西哥 2026 年 1–10 月對美出口仍大幅成長，總出口年增 30.3%，躍升全球第七大出口國。墨西哥製造業持續擴張，帶動零組件與設備的進口需求。",
-    "De enero a octubre las exportaciones a EE. UU. sumaron unos US$548.600 millones; las exportaciones totales crecieron 30,3% y México subió al séptimo lugar mundial.",
-    "January–October exports to the US were about US$548.6 billion; total exports grew 30.3%, lifting Mexico to the world's seventh-largest exporter."
+    "墨西哥 11 月出口年增 44%，主要由非汽車製造業帶動，全年出口可望創新高。墨西哥製造業擴張持續帶動零組件、機械與原料的進口需求，對台灣供應商是機會。",
+    "Las ventas al exterior repuntaron en noviembre impulsadas por las manufacturas no automotrices, y el año perfila un récord.",
+    "Exports surged in November on non-auto manufacturing, and the year is shaping up as a record."
    ],
-   "source": "Mexico Business News",
-   "url": "https://mexicobusiness.news/trade-and-investment/news/mexico-us-exports-rise-226-despite-higher-us-tariffs"
+   "source": "El Financiero",
+   "url": "https://www.elfinanciero.com.mx/economia/2026/12/24/exportaciones-en-mexico-repuntan-44-por-ciento-y-perfilan-record-para-este-ano/"
   },
   {
    "country": "MX",
