@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": [
   {
    "country": "MX",
@@ -35,19 +35,19 @@
   },
   {
    "country": "MX",
-   "date": "2026-12-24",
+   "date": "2026-12-23",
    "title": [
-    "墨西哥 11 月出口大增 44%，全年可望創紀錄",
-    "Las exportaciones de México repuntan 44% y perfilan récord para este año",
-    "Mexico's exports jump 44% in November, on track for a record year"
+    "墨西哥 1–11 月貿易順差 108 億美元，六年來最大；資料中心電子設備出口大增",
+    "México logra su mayor superávit comercial en seis años: US$10.810 millones en 2026",
+    "Mexico posts its largest trade surplus in six years, US$10.8 billion in 2026"
    ],
    "summary": [
-    "墨西哥 11 月出口成長 44%，主要由非汽車製造業帶動，全年出口可望創新高。墨西哥製造業擴張持續帶動零組件、機械與原料的進口需求，對台灣供應商是機會。",
-    "Las ventas al exterior repuntaron en noviembre impulsadas por las manufacturas no automotrices, y el año perfila un récord.",
-    "Exports surged in November on non-auto manufacturing, and the year is shaping up as a record."
+    "INEGI 數據顯示 1–11 月順差 108.1 億美元（去年同期逆差 22.6 億），11 月順差 12.58 億美元，資料中心用電子設備出口抵銷石油逆差；Banamex 預期 2027 年動能放緩（預測）。伺服器與電子零組件供應鏈的台灣廠商可留意墨西哥組裝需求。",
+    "De enero a noviembre el saldo fue de US$10.810 millones frente a un déficit de US$2.258 millones un año antes; las exportaciones de equipo electrónico para centros de datos compensan el déficit petrolero.",
+    "January–November showed a US$10.8 billion surplus versus a US$2.3 billion deficit a year earlier; exports of electronics for data centres offset the oil deficit."
    ],
-   "source": "El Financiero",
-   "url": "https://www.elfinanciero.com.mx/economia/2026/12/24/exportaciones-en-mexico-repuntan-44-por-ciento-y-perfilan-record-para-este-ano/"
+   "source": "Expansión",
+   "url": "https://expansion.mx/economia/2026/12/23/mexico-logra-su-mayor-superavit-comercial-en-seis-anos"
   },
   {
    "country": "MX",
@@ -99,19 +99,19 @@
   },
   {
    "country": "AR",
-   "date": "2026-12-18",
+   "date": "",
    "title": [
-    "阿根廷國家風險指數一週大跌逾 160 點，跌破 800 點",
-    "El riesgo país perforó los 800 puntos en una semana de buenas noticias para el Gobierno",
-    "Argentina's country risk falls below 800 points after a week of good news"
+    "阿根廷 LNG 計畫做出最終投資決定，2033 年起年出口逾 90 億美元",
+    "Milei: «Hoy es un día histórico», Argentina LNG exportará unos US$9.000 millones al año desde 2033",
+    "Argentina LNG reaches final investment decision, targeting US$9 billion a year in exports from 2033"
    ],
    "summary": [
-    "摩根大通國家風險指數五天內下跌逾 160 點至約 805 點，為 11 月初以來最低；官方零售匯率約 1,650 披索兌 1 美元，仍低於匯率區間上限約 24%。融資條件改善有助當地企業進口與投資。",
-    "El indicador de JP Morgan cayó más de 160 unidades en cinco días, a unos 805 puntos; el dólar oficial minorista cerró en $1.650, cerca de 24% por debajo del techo de la banda.",
-    "JP Morgan's index fell more than 160 points in five days to about 805; the official retail dollar was at 1,650 pesos, about 24% below the top of the currency band."
+    "米雷伊主持 YPF、Eni 與 XRG 液化天然氣計畫的最終投資決定簽署，官方預估 2033 年起每年出口逾 90 億美元（預測）。大型能源建設將帶動管線、鋼構、電機設備等採購需求。",
+    "Milei encabezó la firma de la decisión final de inversión del proyecto de GNL de YPF, Eni y XRG; las proyecciones oficiales apuntan a más de US$9.000 millones anuales desde 2033.",
+    "Milei led the signing of the final investment decision on the YPF, Eni and XRG LNG project; official projections point to over US$9 billion a year from 2033."
    ],
-   "source": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/el-riesgo-pais-perfora-los-800-puntos-en-una-semana-de-buenas-noticias-para-el-gobierno-nid18122026/"
+   "source": "Perfil",
+   "url": "https://www.perfil.com/economia/milei-hoy-es-un-dia-historico-argentina-generara-exportaciones-por-unos-us-9.000-millones-cada-ano-a-partir-de-2033-akxrA3t52abr"
   },
   {
    "country": "AR",
