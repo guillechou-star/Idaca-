@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "items": [
   {
    "country": "MX",
@@ -115,19 +115,19 @@
   },
   {
    "country": "AR",
-   "date": "2026-12-21",
+   "date": "",
    "title": [
-    "阿根廷總工會完成 4 小時罷工，警告「衝突將持續」",
-    "La CGT cerró su paro de cuatro horas con una advertencia: «Esta conflictividad va a continuar»",
-    "CGT ends four-hour strike, warns 'this conflict will continue'"
+    "美國超越中國，成為阿根廷第二大出口市場",
+    "Giro comercial: EE. UU. desplazó a China como destino de las exportaciones y dejó un superávit de US$3.310 millones",
+    "US overtakes China as Argentina's No. 2 export market, with a US$3.3 billion surplus"
    ],
    "summary": [
-    "總工會 21 日上午 10 點至下午 2 點罷工，抗議米雷伊經濟政策，未舉行中央遊行，地鐵等交通部分中斷。工會表示將視政府回應決定後續行動，年底前往阿根廷的物流與商務行程宜預留彈性。",
-    "La CGT paró de 10 a 14 contra el rumbo económico, sin movilización central y con cortes en el subte; aguardará una señal del Gobierno para definir nuevas medidas.",
-    "The CGT struck from 10:00 to 14:00 against economic policy, with no central march and some subway stoppages; it will await a government signal before deciding next steps."
+    "INDEC 數據顯示 1–11 月阿根廷對美出口 95.18 億美元、略高於對中國的 94.73 億美元，對美順差 33.1 億美元、對中國逆差 69.65 億美元；原油已取代黃豆粉成為最大單一出口品。阿根廷自亞洲進口依存度高，台灣商品面臨中國貨的價格競爭。",
+    "Entre enero y noviembre las exportaciones a EE. UU. sumaron US$9.518 millones y a China US$9.473 millones; el superávit con EE. UU. fue de US$3.310 millones y el déficit con China de US$6.965 millones.",
+    "January–November exports to the US were US$9.52 billion versus US$9.47 billion to China; Argentina ran a US$3.31 billion surplus with the US and a US$6.97 billion deficit with China."
    ],
-   "source": "El Cronista",
-   "url": "https://www.cronista.com/economia-politica/la-cgt-cerro-su-paro-de-cuatro-horas-con-una-advertencia-al-gobierno-esta-conflictividad-va-a-continuar/"
+   "source": "Ámbito",
+   "url": "https://www.ambito.com/economia/giro-comercial-eeuu-desplazo-china-como-destino-las-exportaciones-y-dejo-un-superavit-us3310-millones-n6359951"
   },
   {
    "country": "AR",
