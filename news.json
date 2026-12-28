@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "items": [
   {
    "country": "MX",
@@ -32,6 +32,22 @@
    ],
    "source": "BNamericas",
    "url": "https://www.bnamericas.com/en/news/mexico-faces-march-deadline-on-possible-us-punitive-tariffs"
+  },
+  {
+   "country": "MX",
+   "date": "",
+   "title": [
+    "墨西哥與阿根廷延長剩餘配額汽車零關稅",
+    "México y Argentina extienden el arancel cero para vehículos pendientes de importación",
+    "Mexico and Argentina extend zero tariffs on remaining vehicle import quotas"
+   ],
+   "summary": [
+    "墨西哥經濟部表示，阿根廷將延長對先前配額剩餘的輕型商用車與乘用車適用零關稅。兩國汽車貿易持續暢通，供應墨西哥車廠的台灣汽車零組件可間接受惠。",
+    "La Secretaría de Economía informó que Argentina extenderá el arancel cero para vehículos comerciales ligeros y de pasajeros que quedaron como remanentes de cuotas previas.",
+    "Mexico's Economy Ministry said Argentina will extend zero tariffs for light commercial and passenger vehicles left over from previous quotas."
+   ],
+   "source": "El CEO",
+   "url": "https://elceo.com/economia/mexico-argentina-extienden-arancel-cero-importacion-unidades-especificas/"
   },
   {
    "country": "MX",
@@ -144,22 +160,6 @@
    ],
    "source": "Infobae",
    "url": "https://infobae.com/economia/2026/12/22/que-es-el-arti-los-puntos-clave-del-acuerdo-comercial-entre-argentina-y-los-eeuu-que-trata-hoy-el-senado"
-  },
-  {
-   "country": "AR",
-   "date": "2026-12-15",
-   "title": [
-    "阿根廷 11 月通膨 1.5%，為 2026 年最低",
-    "La inflación de noviembre fue de 1,5%, la más baja de 2026",
-    "Argentina's November inflation was 1.5%, the lowest of 2026"
-   ],
-   "summary": [
-    "INDEC 公布 11 月物價上漲 1.5%，低於 10 月的 2.2% 與市場預期，年增 31.9%、核心通膨 1.4%。通膨放緩有助穩定當地購買力與進口需求。",
-    "El INDEC informó una suba de 1,5%, por debajo del 2,2% de octubre y de lo esperado; la interanual fue de 31,9% y la núcleo, de 1,4%.",
-    "INDEC reported a 1.5% rise, below October's 2.2% and forecasts; the annual rate was 31.9% and core inflation 1.4%."
-   ],
-   "source": "El Doce",
-   "url": "https://eldoce.tv/politica/2026/12/15/la-inflacion-fue-del-15-en-noviembre-y-alcanzo-el-nivel-mas-bajo-de-2026/"
   }
  ]
 }
