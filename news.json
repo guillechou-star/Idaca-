@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
   {
    "country": "MX",
@@ -67,19 +67,19 @@
   },
   {
    "country": "MX",
-   "date": "2026-12-18",
+   "date": "2026-12-31",
    "title": [
-    "墨西哥央行維持利率 6.25%，披索約 19.96 兌 1 美元",
-    "Banxico mantiene su tasa en 6,25%; el peso ronda los 19,96 por dólar",
-    "Banxico holds its rate at 6.25%; peso near 19.96 per dollar"
+    "墨西哥 2027 年取消雞肉與小麥粉進口免稅，恢復課徵關稅",
+    "El pollo y la harina de trigo tendrán nuevos aranceles en 2027 en México",
+    "Mexico to reimpose tariffs on chicken and wheat flour in 2027"
    ],
    "summary": [
-    "央行於 12 月 17 日宣布維持基準利率不變，披索小幅走強；民間預估年底匯率中位數上調至 19.40（預測）。披索偏弱讓以美元報價的台灣商品在當地相對變貴，報價時宜考慮匯率。",
-    "Banxico anunció el 17 de diciembre que mantiene la tasa de referencia y el peso ganó ligeramente; la encuesta de analistas subió a 19,40 su previsión de cierre de año (proyección).",
-    "Banxico said on December 17 it is holding its benchmark rate, and the peso firmed slightly; the analysts' survey raised its year-end forecast to 19.40 (a projection)."
+    "墨西哥政府將取消禽肉與小麥粉的進口關稅豁免，2027 年相關價格可能上漲。這顯示墨西哥正逐步收回過去的進口免稅措施，食品出口商應確認自身品項的最新稅率。",
+    "El Gobierno retirará la exención arancelaria para la carne de ave y la harina de trigo, lo que podría presionar sus precios en 2027.",
+    "The government will end the tariff exemption on poultry and wheat flour, which could push their prices up in 2027."
    ],
-   "source": "El Imparcial",
-   "url": "https://elimparcial.com/dinero/2026/12/18/peso-mexicano-se-impulsa-ante-el-dolar-y-asi-cotiza-el-tipo-de-cambio-este-viernes-18-de-diciembre"
+   "source": "Infobae",
+   "url": "https://infobae.com/mexico/2026/12/31/pollo-y-harina-de-trigo-los-productos-que-podrian-subir-de-precio-en-2027-a-causa-de-los-aranceles"
   },
   {
    "country": "AR",
