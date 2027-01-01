@@ -1,21 +1,21 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "country": "MX",
-   "date": "2026-12-28",
+   "date": "2026-12-31",
    "title": [
-    "美墨關稅仍未鬆綁，分析師預期 2027 年逐步調降",
-    "T-MEC: persiste la incertidumbre para México al no destrabar los aranceles",
-    "USMCA: uncertainty persists as Mexico fails to unlock tariff cuts"
+    "美國以「在美設廠」換取較低汽車關稅；符合 USMCA 的汽車僅就非美國成分課 20%",
+    "Trump ofrece menores aranceles automotrices a cambio de más fábricas en Estados Unidos",
+    "Trump offers lower auto tariffs in exchange for more US factories"
    ],
    "summary": [
-    "墨西哥與美國仍未談成調降汽車、鋼鋁關稅，投資不確定性延續到年底，分析師預期 2027 年可能逐步降稅（預測）。在墨生產輸美的台灣廠商，2027 年初仍應以現行稅率估算成本。",
-    "México y EE. UU. no han logrado destrabar la reducción arancelaria, lo que genera incertidumbre para la inversión; los analistas perfilan una reducción gradual en 2027 (proyección).",
-    "Mexico and the US have yet to unlock tariff cuts, weighing on investment; analysts expect a gradual reduction in 2027 (a forecast)."
+    "新公告為墨西哥、加拿大汽車開出優惠稅率途徑，符合 USMCA 優惠待遇的汽車適用 20% 關稅、只對非美國成分的價值課徵，但並非全面降稅。在墨汽車供應鏈的台灣零件商，提高美國成分比例可降低客戶的關稅負擔。",
+    "Para los autos que califiquen para el trato preferencial del T-MEC, la proclamación contempla una tasa de 20% aplicada solo sobre el valor del contenido no estadounidense; no será una reducción generalizada.",
+    "For vehicles that qualify for USMCA preferential treatment, the proclamation sets a 20% rate on the value of non-US content only; it is not a blanket cut."
    ],
-   "source": "El CEO",
-   "url": "https://elceo.com/economia/t-mec-persiste-la-incertidumbre-para-mexico-al-no-destrabar-los-aranceles/"
+   "source": "Expansión",
+   "url": "https://expansion.mx/economia/2026/12/31/trump-menores-aranceles-automotrices-tmec"
   },
   {
    "country": "MX",
@@ -115,19 +115,19 @@
   },
   {
    "country": "AR",
-   "date": "",
+   "date": "2027-01-01",
    "title": [
-    "阿根廷 LNG 計畫做出最終投資決定，2033 年起年出口逾 90 億美元",
-    "Milei: «Hoy es un día histórico», Argentina LNG exportará unos US$9.000 millones al año desde 2033",
-    "Argentina LNG reaches final investment decision, targeting US$9 billion a year in exports from 2033"
+    "生產結構轉變，阿根廷 2027 年出口可望再創紀錄",
+    "Con un cambio en la matriz productiva, 2027 se encamina hacia un nuevo récord de exportaciones",
+    "With a shift in its production mix, Argentina heads for another export record in 2027"
    ],
    "summary": [
-    "米雷伊主持 YPF、Eni 與 XRG 液化天然氣計畫的最終投資決定簽署，官方預估 2033 年起每年出口逾 90 億美元（預測）。大型能源建設將帶動管線、鋼構、電機設備等採購需求。",
-    "Milei encabezó la firma de la decisión final de inversión del proyecto de GNL de YPF, Eni y XRG; las proyecciones oficiales apuntan a más de US$9.000 millones anuales desde 2033.",
-    "Milei led the signing of the final investment decision on the YPF, Eni and XRG LNG project; official projections point to over US$9 billion a year from 2033."
+    "阿根廷出口商協會（CERA）預估 2027 年商品出口約 1,073 億美元（預測），石油已成最大出口品；12 月貿易數據將於 1 月 19 日公布。出口創匯增加可支撐阿根廷進口能力，但巴西需求減弱可能拖累工業品出口。",
+    "La Cámara de Exportadores estima ventas de bienes cercanas a US$107.300 millones en 2027 (proyección), con el petróleo como principal producto exportado.",
+    "The exporters' chamber estimates goods exports of about US$107.3 billion in 2027 (a forecast), with oil now the top export."
    ],
-   "source": "Perfil",
-   "url": "https://www.perfil.com/economia/milei-hoy-es-un-dia-historico-argentina-generara-exportaciones-por-unos-us-9.000-millones-cada-ano-a-partir-de-2033-akxrA3t52abr"
+   "source": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/con-un-cambio-en-la-matriz-productiva-2027-se-encamina-hacia-un-nuevo-record-de-exportaciones-nid01012027/"
   },
   {
    "country": "AR",
